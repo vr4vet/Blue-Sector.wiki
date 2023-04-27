@@ -1,4 +1,4 @@
-# Fishmerd Controls
+# MerdControls
 
 ## Scripts
 
