@@ -1,1 +1,18 @@
 Welcome to the Blue-Sector wiki!
+
+## Components:
+ - [Fish][fish]
+ - [FishSystem][fishsystem]
+ - [MerdCamera][merdcamera]
+ - [MerdControls][merdcontrols]
+ - [Modes][modes]
+ - [Scoring][scoring]
+ - [Tutorial]
+
+[fish]: https://github.com/vr4vet/Blue-Sector/wiki/Fish
+[fishsystem]: https://github.com/vr4vet/Blue-Sector/wiki/Fish-System
+[merdcamera]: https://github.com/vr4vet/Blue-Sector/wiki/MerdCamera
+[merdcontrols]: https://github.com/vr4vet/Blue-Sector/wiki/MerdControls
+[modes]: https://github.com/vr4vet/Blue-Sector/wiki/Modes
+[scoring]: https://github.com/vr4vet/Blue-Sector/wiki/Scoring
+[tutorial]: https://github.com/vr4vet/Blue-Sector/wiki/Tutorial
