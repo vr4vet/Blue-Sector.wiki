@@ -1,4 +1,4 @@
-Welcome to the Blue-Sector wiki!
+Welcome to the Blue Sector wiki! 🐟🎣
 
 ## Components:
  - [Fish][fish]
