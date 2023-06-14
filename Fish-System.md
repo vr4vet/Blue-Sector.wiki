@@ -14,13 +14,13 @@ when hungry.
 The FishSystem component has many attributes which can be set in Unity's
 Inspector:
 
- - Merd Nr: Identificating number
- - Fish: Fish component
- - Radius: The system's radius
- - Height: The system's height
- - Amount Of Fish: The amount of fish which will be instantiated within this
+ - **Merd Nr:** Identificating number
+ - **Fish:** Fish component
+ - **Radius:** The system's radius
+ - **Height:** The system's height
+ - **Amount Of Fish:** The amount of fish which will be instantiated within this
  system
- - Fullness Divider: A float between 0 and 1 which decides where the fish cage
+ - **Fullness Divider:** A float between 0 and 1 which decides where the fish cage
  is divided between full and hunger zone
- - Swim Speed (vertical and horisonal): Float values which decide vertical and
+ - **Swim Speed (vertical and horisonal):** Float values which decide vertical and
  horisontal swim speed respectively
