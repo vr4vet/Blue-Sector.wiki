@@ -8,6 +8,6 @@ This is a hologram that shows the position of the selected fish cage camera in r
 If set up properly, the hologram's camera will move and rotate like the selected FishSystem GameObject's camera, providing an easy way to see what is happening and recover if the player is lost.
 
 ### Variables
-There are two variables for adjusting the hologram camera's positioning. This is useful when it is not centered properly in proportion to the cameras in the fish cages: 
+There are two variables for adjusting the hologram camera's positioning. This is useful when it is not centered properly relative to the cameras in the fish cages: 
 - **OffsetZ:** Adjusts the hologram camera's Z-position.  
 - **OffsetY:** Adjusts the hologram camera's Y-position.
