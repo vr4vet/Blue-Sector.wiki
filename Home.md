@@ -5,6 +5,7 @@ Welcome to the Blue Sector wiki! 🐟🎣
  - [FishSystem][fishsystem]
  - [MerdCamera][merdcamera]
  - [MerdControls][merdcontrols]
+ - [MerdHologram][merdhologram]
  - [Modes][modes]
  - [Scoring][scoring]
  - [Tutorial]
