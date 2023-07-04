@@ -1,6 +1,7 @@
 Welcome to the Blue Sector wiki! 🐟🎣
 
 ## Components:
+ - [Audio][audio]
  - [Fish][fish]
  - [FishSystem][fishsystem]
  - [MerdCamera][merdcamera]
@@ -10,6 +11,7 @@ Welcome to the Blue Sector wiki! 🐟🎣
  - [Scoring][scoring]
  - [Tutorial]
 
+[audio]: https://github.com/vr4vet/Blue-Sector/wiki/Audio
 [fish]: https://github.com/vr4vet/Blue-Sector/wiki/Fish
 [fishsystem]: https://github.com/vr4vet/Blue-Sector/wiki/Fish-System
 [merdcamera]: https://github.com/vr4vet/Blue-Sector/wiki/MerdCamera
