@@ -132,12 +132,12 @@ The GameManager is responsible for:
 ### `FactoryFishSpawner`
 The FactoryFishSpawner is used to spawn the fish prefab in varying sizes and with varying textures.
 Some important things to note:
--The FactoryFishSpawner is made to use the FishFactorySalmon prefab.
--The FactoryFishSpawner contains a number of serialized fields that allows for tweaking of spawning peramiters in the unity editor.
--If the "alive fish percent" is set to 100% only alive fish will spawn regardless of what the "bad fish percent" is set to.
--The "stunned fish percent" is set as 100% - ("bad fish percent" + "alive fish percent"), if the two latter are more than 100% no stunned fish will spawn.
--"Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
--"Toggle fish gutting chance" should only be toggled for the spawners spawning fish for the gutting station. The "successful gutting", "incomplete gutting" and "bad gutting" percentages works the same way as the "alive", "bad" and "stunned" percentages.
+- The FactoryFishSpawner is made to use the FishFactorySalmon prefab.
+- The FactoryFishSpawner contains a number of serialized fields that allows for tweaking of spawning peramiters in the unity editor.
+- If the "alive fish percent" is set to 100% only alive fish will spawn regardless of what the "bad fish percent" is set to.
+- The "stunned fish percent" is set as 100% - ("bad fish percent" + "alive fish percent"), if the two latter are more than 100% no stunned fish will spawn.
+- "Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
+- "Toggle fish gutting chance" should only be toggled for the spawners spawning fish for the gutting station. The "successful gutting", "incomplete gutting" and "bad gutting" percentages works the same way as the "alive", "bad" and "stunned" percentages.
 
 ### `FactoryFishState`
 
