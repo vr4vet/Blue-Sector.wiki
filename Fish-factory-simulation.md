@@ -129,6 +129,40 @@ The GameManager is responsible for:
 - Toggling the room tasks to on and off
 - Keeping track of the player's score (While not a full feature, this has been added to easier implemented score and feedback systems at a later date)
 
+### `FactoryFishSpawner`
+The FactoryFishSpawner is used to spawn the fish prefab in varying sizes and with varying textures.
+Some important things to note:
+-The FactoryFishSpawner is made to use the FishFactorySalmon prefab.
+-The FactoryFishSpawner contains a number of serialized fields that allows for tweaking of spawning peramiters in the unity editor.
+-If the "alive fish percent" is set to 100% only alive fish will spawn regardless of what the "bad fish percent" is set to.
+-The "stunned fish percent" is set as 100% - ("bad fish percent" + "alive fish percent"), if the two latter are more than 100% no stunned fish will spawn.
+-"Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
+-"Toggle fish gutting chance" should only be toggled for the spawners spawning fish for the gutting station. The "successful gutting", "incomplete gutting" and "bad gutting" percentages works the same way as the "alive", "bad" and "stunned" percentages.
+
+### `FactoryFishState`
+
+### `FishSortingButton`
+
+### `FishSortingTrigger`
+
+### `GutFish`
+
+### `GuttingFishSorting`
+
+### `BarrierFishHandeling`
+
+### `BarrierScript`
+
+### `CutFishBody`
+
+### `CutFishGill`
+
+### `StunFish`
+
+### `DiscardBadFish`
+
+### `KnifeState`
+
 ## Videos
 The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
 
