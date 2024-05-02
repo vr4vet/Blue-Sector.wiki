@@ -1,3 +1,4 @@
+
 FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a Salmon processing facility. These tasks
 
 # Project structure
@@ -18,13 +19,23 @@ The project is divided into three different scenes, representing different secti
 * Bleeding station, `BleedingStation.unity`
 * Quality Assurance station, `QAstation.unity`
 
-### Bleeding Station
-The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. This task can be deconstructed into subtasks: 
-
+### Bleeding
+The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. The layout of the factory is heavily based on a Salmon processing facility at Frøya, with minor modifications for more user friendly navigation in the scene. Bleeding the fish is heavily reliant on the knife prefab. The main objective can be deconstructed into the following instructions: 
 * You should cut the gills of unconcious fish.
 * If the fish is alive it should be manually stunned and then cut.
-* If the fish is unfit for human consumption, it should be discarded.
+* Fish unfit for human consumption should be discarded.
 
+### Quality Assurance
+The quality assurance station (hereby referred to as QA-Station), differs from the other scenes, as it is both larger, and has two separate working stations: quality sorting and gutting control. The main objective is to asses the quality of the fish. 
+
+#### Quality sorting station
+At the quality sorting station the user will operate a button based machine that electronically assigns a tag to the fish - indicating its quality. The fish models has a quality level assigned at the spawner, and will differ in texture and size. The machine itself is a core prefab for this task. The task can be deconstructed into the following instructions:
+* The user should click a button at the machine, corresponding to the level of quality that the fish has.
+* The user should then slide the fish into a slot in the machine
+* Fish unfit for human consumption should be discarded.
+
+#### Gutting control station
+At the gutting control station the user will manually control fish after gutting. The user should be checking both sides of the fish for wounds and checking wether the fish is gutted or not. The station comprises of a platform equipped with a lever that toggles a barrier which guides the fish to a secondary conveyour belt at demand.
 
 ## Prefabs
 
