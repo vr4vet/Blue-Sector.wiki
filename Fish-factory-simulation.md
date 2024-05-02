@@ -74,6 +74,8 @@ The project is divided into three different scenes, representing different secti
 * Bleeding station, `BleedingStation.unity`
 * Quality Assurance station, `QAstation.unity`
 
+Each scene uses the NPC prefab as guides to help the user understand what objectives there is to do, as well as why these steps are important in the factory. Each room has one main objective, which can be divided into several subtasks.
+
 ### Bleeding
 The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. The layout of the factory is heavily based on a Salmon processing facility at Frøya, with minor modifications for more user friendly navigation in the scene. Bleeding the fish is heavily reliant on the knife prefab. The main objective can be deconstructed into the following instructions: 
 * You should cut the gills of unconscious fish.
@@ -112,7 +114,16 @@ At the moment this scene is the ideal starting point for the simulation.
 ## Sounds
 The sound assets are mainly accessed by the AudioManager and the GameManager. The sounds are used to provide audio feedback on user tasks to indicate that an action was performed, or wether an action was the correct/incorrect choice.
 
-Each scene uses the NPC prefab as guides to help the user understand what objectives there is to do, as well as why these steps are important in the factory. Each room has one main objective, which can be divided into several subtasks.
+## Animations
+
+## Materials
+
+## Scriptable Objects
+
+## Textures
+
+## Videos
+The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
 
 # Unit tests
 The project is unit-tested using Unity's own framework. The tests can be ran using unity test runner tool, and we recommend running them to ensure that nothing is broken after changes to the project assets. The tests are simplified by using prefabs, which are loaded into the testfile using the `Resources.load()` method. This loads files such as sounds, and prefabs from the Resources folder, hence you should be careful about moving assets out of the Resources folder. The Test folder uses an assembler file to reference the scripts in the scripts folder. 
