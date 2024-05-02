@@ -3,4 +3,4 @@ Trym Lund Flogard\
 Emil Aron Andresen Mathiesen\
 Tor Jacob Neple\
 Quynh-Lan Nguyen Pham\
-Markus Aleksander Råkil Johansen\
+Markus Aleksander Råkil Johansen
