@@ -2,7 +2,71 @@
 FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a Salmon processing facility. These tasks
 
 # Project structure
-The projects folder structure is as following:
+The projects structure untidy at the moment, but will be improved before cessation of the bachelor project spring 2024. Currently the folder structure is as following:
+```
+FishFactory
+ ┣ Animations
+ ┣ Materials
+ ┣ Old project
+ ┃ ┣ Animations
+ ┃ ┣ CommonAssets
+ ┃ ┣ FactoryAssets
+ ┣ Prefabs
+ ┣ Resources
+ ┃ ┣ Materials
+ ┃ ┃ ┣ Fish
+ ┃ ┃ ┣ HSE
+ ┃ ┃ ┣ Materials
+ ┃ ┃ ┣ Old project material
+ ┃ ┃ ┣ Physics
+ ┃ ┃ ┣ Posters
+ ┃ ┃ ┃ ┣ Materials
+ ┃ ┃ ┣ RenderPipeline
+ ┃ ┃ ┣ Rubber
+ ┃ ┃ ┣ Shaders
+ ┃ ┃ ┣ Task2
+ ┃ ┃ ┣ Wood_003_SD
+ ┃ ┣ Prefabs
+ ┃ ┃ ┣ ChippedKnife
+ ┃ ┃ ┣ Fish
+ ┃ ┃ ┣ Knife
+ ┃ ┃ ┣ NPC
+ ┃ ┃ ┃ ┣ BleedingStation
+ ┃ ┃ ┃ ┣ HSE
+ ┃ ┃ ┃ ┣ QAStation
+ ┃ ┃ ┃ ┃ ┣ Workers
+ ┃ ┃ ┣ Old project
+ ┃ ┃ ┃ ┣ CommonAssets
+ ┃ ┃ ┃ ┃ ┣ Blender
+ ┃ ┃ ┃ ┣ Factory
+ ┃ ┃ ┃ ┃ ┣ Blender
+ ┃ ┃ ┃ ┣ FactoryModels
+ ┃ ┃ ┃ ┣ HSE
+ ┃ ┃ ┃ ┣ Models
+ ┃ ┃ ┃ ┣ Task1
+ ┃ ┃ ┃ ┣ Task3
+ ┃ ┃ ┣ RoomStructures
+ ┣ Scenes
+ ┣ ScriptableObjects
+ ┃ ┣ Skills
+ ┃ ┃ ┣ BleedingStation
+ ┃ ┃ ┣ HSERoom
+ ┃ ┣ SubTasks
+ ┃ ┃ ┣ BleedingStation
+ ┃ ┃ ┣ HSERoom
+ ┃ ┣ Tasks
+ ┃ ┃ ┣ BleedingStation
+ ┃ ┃ ┣ HSERoom
+ ┣ Scripts
+ ┃ ┣ Common
+ ┃ ┣ HSERoom
+ ┃ ┣ SceneLogic
+ ┣ Tests
+ ┃ ┣ PlayMode
+ ┣ Textures
+ ┃ ┣ MetalStairs
+ ┣ Videos
+```
 
 # Assets
 The simulation is comprised of several assets, in multiple categories. These assets, except for scenes are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: Prefabs, Sounds, Materials.
