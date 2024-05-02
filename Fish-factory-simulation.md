@@ -12,10 +12,19 @@ The goal of these unit tests is to ensure that core game logic is working as int
 The simulation is comprised of several assets, in multiple categories. These assets, except for scenes are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: Prefabs, Sounds, Materials.
 
 ## Scenes
-The project is divided into three different scenes, representing different sections of the factory
+The project is divided into three different scenes, representing different sections of the factory:
+
 * Health security enviroment room, `HSEroom.unity`
 * Bleeding station, `BleedingStation.unity`
 * Quality Assurance station, `QAstation.unity`
+
+### Bleeding Station
+The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. This task can be deconstructed into subtasks: 
+
+* You should cut the gills of unconcious fish.
+* If the fish is alive it should be manually stunned and then cut.
+* If the fish is unfit for human consumption, it should be discarded.
+
 
 ## Prefabs
 
