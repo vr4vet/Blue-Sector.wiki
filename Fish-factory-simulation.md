@@ -8,9 +8,6 @@ FishFactory
  ┣ Animations
  ┣ Materials
  ┣ Old project
- ┃ ┣ Animations
- ┃ ┣ CommonAssets
- ┃ ┣ FactoryAssets
  ┣ Prefabs
  ┣ Resources
  ┃ ┣ Materials
@@ -25,7 +22,6 @@ FishFactory
  ┃ ┃ ┣ Rubber
  ┃ ┃ ┣ Shaders
  ┃ ┃ ┣ Task2
- ┃ ┃ ┣ Wood_003_SD
  ┃ ┣ Prefabs
  ┃ ┃ ┣ ChippedKnife
  ┃ ┃ ┣ Fish
