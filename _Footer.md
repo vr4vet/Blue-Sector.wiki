@@ -5,4 +5,4 @@ Tor Jacob Neple\
 Quynh-Lan Nguyen Pham\
 Markus Aleksander Råkil Johansen\
 Jon Pape Hallem\
-Herman Sætre\
+Herman Sætre
