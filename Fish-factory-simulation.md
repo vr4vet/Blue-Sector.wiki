@@ -107,9 +107,13 @@ The HSE station is transferred to this project from the previous iteration of th
 At the moment this scene is the ideal starting point for the simulation.
 
 ## Prefabs
-
+Most of the prefabs for this project, is collected from VR4VET core, such as the tablet, NPC, XR rig, etc. This section will only focus on prefabs specific to the project.
 
 ## Scripts
+All of the project scripts are monobehaviour, including our GameManager.
+
+## Videos
+The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
 
 ## Sounds
 The sound assets are mainly accessed by the AudioManager and the GameManager. The sounds are used to provide audio feedback on user tasks to indicate that an action was performed, or wether an action was the correct/incorrect choice.
@@ -122,11 +126,10 @@ The sound assets are mainly accessed by the AudioManager and the GameManager. Th
 
 ## Textures
 
-## Videos
-The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
-
 # Unit tests
 The project is unit-tested using Unity's own framework. The tests can be ran using unity test runner tool, and we recommend running them to ensure that nothing is broken after changes to the project assets. The tests are simplified by using prefabs, which are loaded into the testfile using the `Resources.load()` method. This loads files such as sounds, and prefabs from the Resources folder, hence you should be careful about moving assets out of the Resources folder. The Test folder uses an assembler file to reference the scripts in the scripts folder. 
 
 The goal of these unit tests is to ensure that core game logic is working as intended, and not broken by changes. Currently we have two test files; one for testing the GameManager script, and one for testing the discardFish logic. It is important to further write tests for core game logic scripts such as: `cutFishGill.cs` and `cutFishBody.cs`.
+
+As the project only contains monobehaviour scripts we are currently only using PlayMode testing, which is scenebased testing. Hence, all tests are located in the playMode folder, however extending the testing to editMode in the future should be easy.
 
