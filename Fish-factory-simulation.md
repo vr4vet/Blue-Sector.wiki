@@ -112,6 +112,23 @@ Most of the prefabs for this project, is collected from VR4VET core, such as the
 ## Scripts
 All of the project scripts are monobehaviour, including our GameManager.
 
+### `GameManager`
+The GameManager keeps track of the player's progress and the state of the simulation throughout the Fish Factory.
+Some important things to note:
+- The GameManager is a Singleton, meaning that only one instance of the GameManager can exist at any given time.
+- The GameManager is also a MonoBehaviour, meaning that it should be attached to a GameObject in the Unity Editor. This exists as a prefab.
+- The GameManager should be present in every scene, and should not be destroyed when loading a new scene to ensure persistence of the player's progress.
+- The GameManager is connected to the `AudioManager `object in every scene to play sound effects. The AudioManager prefab should therefore also be present in every scene.
+- The GameManager will dynamically find the AudioManager object in the scene, as well as the game objects for the player's hands, to ensure that the player's gloves are set correctly.
+
+The GameManager is responsible for:
+- Keeping track of the player's progress
+- Playing sound effects
+- Setting the player's gloves based on the player's hand state
+- Setting the HSE room as completed when the player has put on ear protection, gloves, and boots
+- Toggling the room tasks to on and off
+- Keeping track of the player's score (While not a full feature, this has been added to easier implemented score and feedback systems at a later date)
+
 ## Videos
 The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
 
