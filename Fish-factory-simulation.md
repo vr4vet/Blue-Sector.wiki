@@ -1,5 +1,5 @@
 
-FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a Salmon processing facility. These tasks
+FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a Salmon processing facility. 
 
 # Project structure
 The project structure is untidy at the moment, but it will be improved before cessation of the bachelor project spring 2024. Currently the folder structure is as following:
