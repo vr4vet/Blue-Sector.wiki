@@ -152,10 +152,27 @@ Some important things to note:
 - Big variations in size does not work well with the FishFactorySalmon prefab, as the armature objects do not resize properly.
 
 ### `FactoryFishState`
+The `FactoryFishState` is used to make and assign states to the fish as well as containing methods to change the states when needed and a function to move fish that are alive. Some improtant things to note:
+
+- The script is attached to the `FishFactorySlamon` and the `FishFactoryBadFish` as a component.
+- The function `CutFishGills` is used in the bleeding station to check if the user has cut the fish gills on a fish with the correct state and will give feedback and change the state accordingly. 
+- The function `CutFishBody` is used to change the state of the fish to `"BadCut"` if the user miss the gill hitbox.
+- The function `AliveFish` use a coroutine to move the fish that has the `"Alive"` state. This is done by applying a global transform force
 
 ### `FishSortingButton`
+The `FishSortingButton` script is used on the buttons on the sorting machine prefab in order to change the active tier the fish gets put into. Some improtant things to note:
+
+- The public variable `"currentFishTier"` is used in order to ensure only one instance of the active fish tier exists in the scene.
+- The list `"sortedFish"` is used by the script `FishSortingTrigger` to allow a fish to be sorted only once.
+- The tiers are saved as an enum `"FishTier"`, and there are 3 different tiers.
+- The 3 functions `setTier1`, `setTier2` and `setTier3` each set the `"currentFishTier"` to its corresponding tier.
 
 ### `FishSortingTrigger`
+The `FishSortingTrigger` script is used with the sorting machine prefab to check if the fish has been sorted correctly, and to open the correct door to let the fish slide down onto the conveyor. Some improtant things to note:
+
+- The script check the list `"sortedFish"` from `FishSortingButton` to make sure the fish  has not yet been sorted. 
+- The swich case and `OpenDoor` function are used in order to open the correct door corresponding to the slot the fish is placed in.
+- There are 8 swich cases as there are 2 sorting machines in the QA scene. This is in order to open the correct door in the correct sorting machine. 
 
 ### `GutFish`
 
