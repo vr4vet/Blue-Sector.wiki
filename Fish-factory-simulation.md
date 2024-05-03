@@ -77,7 +77,7 @@ The project is divided into three different scenes, representing different secti
 Each scene uses the NPC prefab as guides to help the user understand what objectives there is to do, as well as why these steps are important in the factory. Each room has one main objective, which can be divided into several subtasks.
 
 ### Bleeding
-The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. The layout of the factory is heavily based on a Salmon processing facility at Frøya, with minor modifications for more user friendly navigation in the scene. Bleeding the fish is heavily reliant on the knife prefab. The main objective can be deconstructed into the following instructions: 
+The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. Bleeding the fish is heavily reliant on the knife prefab. The main objective can be deconstructed into the following instructions: 
 * You should cut the gills of unconscious fish.
 * If the fish is alive it should be manually stunned and then cut.
 * Fish unfit for human consumption should be discarded.
@@ -109,6 +109,13 @@ At the moment this scene is the ideal starting point for the simulation.
 ## Prefabs
 Most of the prefabs for this project, is collected from VR4VET core, such as the tablet, NPC, XR rig, etc. This section will only focus on prefabs specific to the project.
 
+### `FishFactorySalmon`
+
+### `FishFactoryBadFish`
+
+### `GameManager`
+
+
 ## Scripts
 All of the project scripts are monobehaviour, including our GameManager.
 
@@ -116,9 +123,9 @@ All of the project scripts are monobehaviour, including our GameManager.
 The GameManager keeps track of the player's progress and the state of the simulation throughout the Fish Factory.
 Some important things to note:
 - The GameManager is a Singleton, meaning that only one instance of the GameManager can exist at any given time.
-- The GameManager is also a MonoBehaviour, meaning that it should be attached to a GameObject in the Unity Editor. This exists as a prefab.
+- The GameManager is also a MonoBehaviour, meaning that it should be attached to a GameObject in the Unity Editor. This exists as the prefab `GameManager`.
 - The GameManager should be present in every scene, and should not be destroyed when loading a new scene to ensure persistence of the player's progress.
-- The GameManager is connected to the `AudioManager `object in every scene to play sound effects. The AudioManager prefab should therefore also be present in every scene.
+- The GameManager is connected to the `AudioManager` prefab to play sound effects. The AudioManager prefab should therefore also be present in every scene.
 - The GameManager will dynamically find the AudioManager object in the scene, as well as the game objects for the player's hands, to ensure that the player's gloves are set correctly.
 
 The GameManager is responsible for:
@@ -127,17 +134,21 @@ The GameManager is responsible for:
 - Setting the player's gloves based on the player's hand state
 - Setting the HSE room as completed when the player has put on ear protection, gloves, and boots
 - Toggling the room tasks to on and off
-- Keeping track of the player's score (While not a full feature, this has been added to easier implemented score and feedback systems at a later date)
+- Keeping track of the player's score (While not a full feature, this has been added to easier implement score and feedback systems at a later date)
 
 ### `FactoryFishSpawner`
 The FactoryFishSpawner is used to spawn the fish prefab in varying sizes and with varying textures.
 Some important things to note:
 - The FactoryFishSpawner is made to use the FishFactorySalmon prefab.
-- The FactoryFishSpawner contains a number of serialized fields that allows for tweaking of spawning peramiters in the unity editor.
+- The initial state of the fish prefab is "stunned".
+- The FactoryFishSpawner contains a number of serialized fields that allows for the tweaking of spawning parameters in the Unity Editor.
 - If the "alive fish percent" is set to 100% only alive fish will spawn regardless of what the "bad fish percent" is set to.
+- Alive fish will move around, per the AliveFish method in `FactoryFishState` script.
 - The "stunned fish percent" is set as 100% - ("bad fish percent" + "alive fish percent"), if the two latter are more than 100% no stunned fish will spawn.
 - "Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
+- The changing of fish tiers change the texture of the original FishFactorySalmon prefab, while the bad fish uses a different prefab (`FishFactoryBadFish`).
 - "Toggle fish gutting chance" should only be toggled for the spawners spawning fish for the gutting station. The "successful gutting", "incomplete gutting" and "bad gutting" percentages works the same way as the "alive", "bad" and "stunned" percentages.
+- Big variations in size does not work well with the FishFactorySalmon prefab, as the armature objects do not resize properly.
 
 ### `FactoryFishState`
 
