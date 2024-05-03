@@ -114,6 +114,7 @@ Most of the prefabs for this project, is collected from VR4VET core, such as the
 ### `FishFactoryBadFish`
 
 ### `GameManager`
+The `GameManager` prefab is an empty GameObject with a `GameManager` script component. To initialize the monobehaviour script it needs to be attached to a GameObject in scene, which is the purpose of the prefab. There exists one `GameManager` object in each scene.
 
 
 ## Scripts
