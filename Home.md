@@ -2,6 +2,7 @@ Welcome to the Blue Sector wiki! 🐟🎣
 
 ## Simulations
 - [Fish Factory/Salmon processing facility][fishFactory]
+- [Fish Feeding][fishFeeding]
 
 ## Components:
  - [Audio][audio]
