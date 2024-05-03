@@ -129,22 +129,13 @@ Some important things to note:
 - The GameManager is connected to the `AudioManager` prefab to play sound effects. The AudioManager prefab should therefore also be present in every scene.
 - The GameManager will dynamically find the AudioManager object in the scene, as well as the game objects for the player's hands, to ensure that the player's gloves are set correctly.
 
-The GameManager is responsible for:
-- Keeping track of the player's progress
-- Playing sound effects
-- Setting the player's gloves based on the player's hand state
-- Setting the HSE room as completed when the player has put on ear protection, gloves, and boots
-- Toggling the room tasks to on and off
-- Keeping track of the player's score (While not a full feature, this has been added to easier implement score and feedback systems at a later date)
-
 ### `FactoryFishSpawner`
 The FactoryFishSpawner is used to spawn the fish prefab in varying sizes and with varying textures.
 Some important things to note:
-- The FactoryFishSpawner is made to use the FishFactorySalmon prefab.
-- The initial state of the fish prefab is "stunned".
+- The FactoryFishSpawner is made to use the `FishFactorySalmon` prefab.
 - The FactoryFishSpawner contains a number of serialized fields that allows for the tweaking of spawning parameters in the Unity Editor.
 - If the "alive fish percent" is set to 100% only alive fish will spawn regardless of what the "bad fish percent" is set to.
-- Alive fish will move around, per the AliveFish method in `FactoryFishState` script.
+- Alive fish will move around, per the `AliveFish` method in `FactoryFishState` script.
 - The "stunned fish percent" is set as 100% - ("bad fish percent" + "alive fish percent"), if the two latter are more than 100% no stunned fish will spawn.
 - "Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
 - The changing of fish tiers change the texture of the original FishFactorySalmon prefab, while the bad fish uses a different prefab (`FishFactoryBadFish`).
