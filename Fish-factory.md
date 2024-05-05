@@ -179,8 +179,10 @@ The `FishSortingTrigger` script is used with the sorting machine prefab to check
 ### `BarrierScript`
 
 ### `CutFishBody`
+The script `CutFishBody` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a wrong cut.
 
 ### `CutFishGill`
+The script `CutFishGill` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a correct cut.
 
 ### `StunFish`
 The script `StunFish` is used on the `StunMachine` prefab to stun fish that are alive. Some improtant things to note:
