@@ -1,7 +1,7 @@
 
-FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a Salmon processing facility. 
+FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a farmed Atlantic salmon processing facility. 
 
-# Project structure
+# Project Structure
 The project structure is untidy at the moment, but it will be improved before cessation of the bachelor project spring 2024. Currently the folder structure is as following:
 ```
 FishFactory
@@ -65,12 +65,12 @@ FishFactory
 ```
 
 # Assets
-The simulation is comprised of several assets, in multiple categories. These assets, except for scenes are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: Prefabs, Sounds, Materials.
+The simulation is comprised of several assets, in multiple categories. These assets, except for scenes, are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: *Prefabs*, *Sounds*, *Materials*.
 
 ## Scenes
 The project is divided into three different scenes, representing different sections of the factory:
 
-* Health security enviroment room, `HSEroom.unity`
+* Health Security and Enviroment room, `HSEroom.unity`
 * Bleeding station, `BleedingStation.unity`
 * Quality Assurance station, `QAstation.unity`
 
@@ -85,19 +85,19 @@ The bleeding station was the first scene to be implemented, and contains one mai
 ### Quality Assurance
 The quality assurance station (hereby referred to as QA-Station), differs from the other scenes, as it is both larger, and has two separate working stations: quality sorting and gutting control. The main objective is to asses the quality of the fish. 
 
-#### Quality sorting station
+#### Quality Sorting Station
 At the quality sorting station the user will operate a button based machine that electronically assigns a tag to the fish - indicating its quality. The fish models has a quality level assigned at the spawner, and will differ in texture and size. The machine itself is a core prefab for this task. The task can be deconstructed into the following instructions:
 * The user should click a button at the machine, corresponding to the level of quality that the fish has.
 * The user should then slide the fish into a slot in the machine
 * Fish unfit for human consumption should be discarded.
 
-#### Gutting control station
+#### Gutting Control Station
 At the gutting control station the user will manually control fish after gutting. The user should be checking both sides of the fish for wounds and checking whether the fish is gutted or not. The station comprises of a platform equipped with a lever that toggles a barrier which guides the fish to a secondary conveyor belt at demand. The objective can be deconstructed into the following instructions:
 * Correctly gutted fish shall follow the conveyor to the left
-* Non-gutted fish should be moved guided by the barrier another conveyor for manual gutting, using the lever.
+* Non-gutted fish should be guided by the lever-controlled barrier to another conveyor for manual gutting.
 * Fish with cut wounds should be discarded.
 
-### Health, security and environment
+### Health, Security and Environment
 The HSE station is transferred to this project from the previous iteration of the FishFactory project, with some improvements related to usability. The objective of this station is to demonstrate the necessary HSE measures that a factory worker needs to take, prior to entering the factory. These measures are as following:
 * Sanitizing hands.
 * Equipping hearing protection.
@@ -117,7 +117,7 @@ This is the main fish prefab is the core of the application, and is involved in 
 This prefab resembles a salmon that is unfit for human consumption, and should be discarded. It uses a completely different fish model than the new `FishFactorySalmon`, which is the result of a 3D scan of a real salmon with salmon louse. The ratio between BadFish and Salmon is controlled by `FishFactorySpawner`. 
 
 ### `FishFactorySpawner`
-`FishFactorySpawner` Is an adaptable fish spawner, that randomly s
+`FishFactorySpawner` Is an adaptable fish spawner, that spawns salmon of varying quality and quantity based on given variables.
 
 ### `GameManager`
 The `GameManager` prefab is an empty GameObject with a `GameManager` script component. To initialize the monobehaviour script it needs to be attached to a GameObject in scene, which is the purpose of the prefab. There exists one `GameManager` object in each scene.
@@ -150,7 +150,7 @@ Some important things to note:
 ### `FactoryFishState`
 The `FactoryFishState` is used to make and assign states to the fish as well as containing methods to change the states when needed and a function to move fish that are alive. Some improtant things to note:
 
-- The script is attached to the `FishFactorySlamon` and the `FishFactoryBadFish` as a component.
+- The script is attached to the `FishFactorySalmon` and the `FishFactoryBadFish` as a component.
 - The function `CutFishGills` is used in the bleeding station to check if the user has cut the fish gills on a fish with the correct state and will give feedback and change the state accordingly. 
 - The function `CutFishBody` is used to change the state of the fish to `"BadCut"` if the user miss the gill hitbox.
 - The function `AliveFish` use a coroutine to move the fish that has the `"Alive"` state. This is done by applying a global transform force
@@ -160,15 +160,15 @@ The `FishSortingButton` script is used on the buttons on the sorting machine pre
 
 - The public variable `"currentFishTier"` is used in order to ensure only one instance of the active fish tier exists in the scene.
 - The list `"sortedFish"` is used by the script `FishSortingTrigger` to allow a fish to be sorted only once.
-- The tiers are saved as an enum `"FishTier"`, and there are 3 different tiers.
-- The 3 functions `setTier1`, `setTier2` and `setTier3` each set the `"currentFishTier"` to its corresponding tier.
+- The tiers are saved as an enum `"FishTier"`, and there are three different tiers.
+- The three functions `setTier1`, `setTier2` and `setTier3` each set the `"currentFishTier"` to its corresponding tier.
 
 ### `FishSortingTrigger`
 The `FishSortingTrigger` script is used with the sorting machine prefab to check if the fish has been sorted correctly, and to open the correct door to let the fish slide down onto the conveyor. Some improtant things to note:
 
 - The script check the list `"sortedFish"` from `FishSortingButton` to make sure the fish  has not yet been sorted. 
 - The swich case and `OpenDoor` function are used in order to open the correct door corresponding to the slot the fish is placed in.
-- There are 8 swich cases as there are 2 sorting machines in the QA scene. This is in order to open the correct door in the correct sorting machine. 
+- There are eight swich cases as there are two sorting machines in the QA scene. This is in order to open the correct door in the correct sorting machine. 
 
 ### `GutFish`
 
@@ -205,13 +205,69 @@ The project utilizes the 360-video prefab from VR4VET core, to display real-life
 ## Sounds
 The sound assets are mainly accessed by the AudioManager and the GameManager. The sounds are used to provide audio feedback on user tasks to indicate that an action was performed, or wether an action was the correct/incorrect choice.
 
+#### `correct`
+The `correct` sound plays whenever the player performs an action in the correct manner. 
+#### `incorrect`
+The `incorrect`sound plays whenever the player performs an action in an incorrect manner.
+#### `door`
+The `door` sound plays whenever the player interacts with a door. 
+
+#### `taskComplete`
+The `taskComplete` sound was intended to play after all tasks in a scene was complete. This feature is not implemented in the current iteration, but the file is kept in the folder. 
+
+#### `click2` 
+The `click2` sound plays when a fish is spawned and "gutted" in the gutting machine. This sound is located in the 'Assets/BNG Framework/Sounds' folder. 
+
 ## Animations
+
+#### `aliveFish`
+The `aliveFish` animation makes fish spawned with vaitable *current state* = "Alive" move and wiggle. 
 
 ## Materials
 
+* Ulike materialer brukes på ulike deler
+
 ## Scriptable Objects
 
+### Skills
+#### *Bleeding Station*
+##### `Bad fish disposal`
+Throw bad fish in the designated spot. 
+##### `Cutting accuracy`
+Accuracy of the gill cut.
+##### `Slaughter overwiev`
+How well the user has bled all the fish, stunned alive fish, stunned alive fish and disposed bad fish. 
+#### *HSE Room*
+##### `Health, safety and environment`
+How well the user has prepared before entering the fish processing facility.
+
+### SubTasks
+#### *Bleeding Station*
+##### `Bleed the fish`
+Grab the knife and cut a wound at the gills of the stunned fish.
+##### `Stun alive fish`
+Alive fish should be stunned before bleeding. 
+##### `Throw bad fish`
+Throw fish not suitable for consumption in designated tub. 
+
+#### *HSE Room*
+##### `Clean shoes`
+Clean boots by placing boots in sink and scrub with scrubber under the focet. 
+##### `Get earprotection and shoes`
+Get the earprotectors and shoes next to the hand cleaning machine. 
+##### `Wash hands`
+Wash hand by putting both hands in the automated washing machine. 
+
+### Tasks
+#### *Bleeding Station*
+##### `Slaughter of the fish`
+Stun alive fish, bleed stunned fish and throw bad fish in tub.
+#### *HSE Room*
+##### `Get ready`
+Get earprotection and shoes, wash hands and clean shoes
+
 ## Textures
+
 
 # Unit tests
 The project is unit-tested using Unity's own framework. The tests can be ran using unity test runner tool, and we recommend running them to ensure that nothing is broken after changes to the project assets. The tests are simplified by using prefabs, which are loaded into the testfile using the `Resources.load()` method. This loads files such as sounds, and prefabs from the Resources folder, hence you should be careful about moving assets out of the Resources folder. The Test folder uses an assembler file to reference the scripts in the scripts folder. 
@@ -219,4 +275,3 @@ The project is unit-tested using Unity's own framework. The tests can be ran usi
 The goal of these unit tests is to ensure that core game logic is working as intended, and not broken by changes. Currently we have two test files; one for testing the GameManager script, and one for testing the discardFish logic. It is important to further write tests for core game logic scripts such as: `cutFishGill.cs` and `cutFishBody.cs`.
 
 As the project only contains monobehaviour scripts we are currently only using PlayMode testing, which is scenebased testing. Hence, all tests are located in the playMode folder, however extending the testing to editMode in the future should be easy.
-
