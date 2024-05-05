@@ -183,10 +183,21 @@ The `FishSortingTrigger` script is used with the sorting machine prefab to check
 ### `CutFishGill`
 
 ### `StunFish`
+The script `StunFish` is used on the `StunMachine` prefab to stun fish that are alive. Some improtant things to note:
+
+- The `StunFish` script is attached to the trigger box on the `StunMachine` prefab.
+- The script will compare the state of the fish and play a either a correct or incorrect sound
 
 ### `DiscardBadFish`
+The `DiscardBadFish` script is used to allow the player to discard fish that has gone bad or are dead. Some improtant things to note:
+
+- The `DiscardBadFish` script is placed as a component on an invisible trigger box inside the discard tub model. 
+- The variable `"destroyFishTreshold"` alows the discard box to acumulate a set number of fish instead of deleting them instanty. This treshold can be adjusted in the editor.
 
 ### `KnifeState`
+The `KnifeState` script determines if the knife should chip and changes the blade model to a chiped blade. Some improtant things to note:
+
+- The `"durabilityCount"` is set to 5 as default but can be changed in the editor or can be assigned a random value.
 
 ## Videos
 The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
