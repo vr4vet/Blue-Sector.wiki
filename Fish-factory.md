@@ -228,6 +228,7 @@ The `aliveFish` animation makes fish spawned with vaitable *current state* = "Al
 * Ulike materialer brukes på ulike deler
 
 ## Scriptable Objects
+Scriptable Objects to save states in the hierarchy of **Tasks** < **Sub tasks** < **Skills**. 
 
 ### Skills
 #### *Bleeding Station*
