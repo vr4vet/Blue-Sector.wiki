@@ -147,26 +147,13 @@ The `FactoryFishState` is used to make and assign states to the fish as well as 
 
 ### `FishSortingButton`
 The `FishSortingButton` script is used on the buttons on the sorting machine prefab in order to change the active tier the fish gets put into. Some improtant things to note:
-
-- The public variable `"currentFishTier"` is used in order to ensure only one instance of the active fish tier exists in the scene.
-- The list `"sortedFish"` is used by the script `FishSortingTrigger` to allow a fish to be sorted only once.
-- The tiers are saved as an enum `"FishTier"`, and there are three different tiers.
-- The three functions `setTier1`, `setTier2` and `setTier3` each set the `"currentFishTier"` to its corresponding tier.
+- `"_currentTier"` is used for ensuring only one active fish tier at a time.
+- The list `"_sortedFish"` is used by the script `FishSortingTrigger.cs` to allow a fish to be sorted only once.
+- The `SetTier` method is used to set the `_currentTier`
 
 ### `FishSortingTrigger`
-The `FishSortingTrigger` script is used with the sorting machine prefab to check if the fish has been sorted correctly, and to open the correct door to let the fish slide down onto the conveyor. Some improtant things to note:
-
-- The script check the list `"sortedFish"` from `FishSortingButton` to make sure the fish  has not yet been sorted. 
-- The swich case and `OpenDoor` function are used in order to open the correct door corresponding to the slot the fish is placed in.
-- There are eight swich cases as there are two sorting machines in the QA scene. This is in order to open the correct door in the correct sorting machine. 
-
-### `GutFish`
-
-### `GuttingFishSorting`
-
-### `BarrierFishHandeling`
-
-### `BarrierScript`
+The `FishSortingTrigger` script is used with the sorting machine prefab to check if the fish has been sorted correctly, and to open the correct door to let the fish slide down onto the conveyor. Some important things to note:
+- The `_door` variable is a serialize field that maps a trigger to the door it opens.
 
 ### `CutFishBody`
 The script `CutFishBody` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a wrong cut.
