@@ -16,4 +16,4 @@ FishFactory is a subsystem of blue-sector, which runs a simulation of several ta
 * [File structure](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-project-structure)
 
 ## Fish Feeding
-Wiki to be implemented in sidebar
+* [Home](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Feeding)
