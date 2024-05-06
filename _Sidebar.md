@@ -1,4 +1,4 @@
-#Blue Sector Wiki
+# Blue Sector Wiki
 
 ## Fish Factory
 
