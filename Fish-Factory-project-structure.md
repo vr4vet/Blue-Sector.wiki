@@ -5,14 +5,11 @@ The project structure is untidy at the moment. The simulation is comprised of se
 Currently the folder structure is as following:
 ```
 📦FishFactory
- ┣ 📂Animations
  ┣ 📂Materials
  ┣ 📂Old project
  ┃ ┣ 📂Animations
  ┃ ┣ 📂CommonAssets
  ┃ ┣ 📂FactoryAssets
- ┣ 📂Prefabs
- ┃ ┣ 📂RoomEquipment
  ┣ 📂Resources
  ┃ ┣ 📂Materials
  ┃ ┃ ┣ 📂Fish
