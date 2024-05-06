@@ -4,36 +4,6 @@ FishFactory is a subsystem of blue-sector, which runs a simulation of several ta
 # Assets
 The simulation is comprised of several assets, in multiple categories. These assets, except for scenes, are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: *Prefabs*, *Sounds*, *Materials*.
 
-### Bleeding
-The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. Bleeding the fish is heavily reliant on the knife prefab. The main objective can be deconstructed into the following instructions: 
-* You should cut the gills of unconscious fish.
-* If the fish is alive it should be manually stunned and then cut.
-* Fish unfit for human consumption should be discarded.
-
-### Quality Assurance
-The quality assurance station (hereby referred to as QA-Station), differs from the other scenes, as it is both larger, and has two separate working stations: quality sorting and gutting control. The main objective is to asses the quality of the fish. 
-
-#### Quality Sorting Station
-At the quality sorting station the user will operate a button based machine that electronically assigns a tag to the fish - indicating its quality. The fish models has a quality level assigned at the spawner, and will differ in texture and size. The machine itself is a core prefab for this task. The task can be deconstructed into the following instructions:
-* The user should click a button at the machine, corresponding to the level of quality that the fish has.
-* The user should then slide the fish into a slot in the machine
-* Fish unfit for human consumption should be discarded.
-
-#### Gutting Control Station
-At the gutting control station the user will manually control fish after gutting. The user should be checking both sides of the fish for wounds and checking whether the fish is gutted or not. The station comprises of a platform equipped with a lever that toggles a barrier which guides the fish to a secondary conveyor belt at demand. The objective can be deconstructed into the following instructions:
-* Correctly gutted fish shall follow the conveyor to the left
-* Non-gutted fish should be guided by the lever-controlled barrier to another conveyor for manual gutting.
-* Fish with cut wounds should be discarded.
-
-### Health, Security and Environment
-The HSE station is transferred to this project from the previous iteration of the FishFactory project, with some improvements related to usability. The objective of this station is to demonstrate the necessary HSE measures that a factory worker needs to take, prior to entering the factory. These measures are as following:
-* Sanitizing hands.
-* Equipping hearing protection.
-* Equipping a steel glove on the non-dominant hand and a silicone glove on the dominant hand.
-* Washing boots then equipping them.
-
-At the moment this scene is the ideal starting point for the simulation.
-
 ## Prefabs
 
 Most of the prefabs for this project, is collected from VR4VET core, such as the tablet, NPC, XR rig, etc. This section will only focus on prefabs specific to the project.  For more details about each prefab, see the documentation in code.
