@@ -10,6 +10,7 @@ FishFactory is a subsystem of blue-sector, which runs a simulation of several ta
 * [Prefabs](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-Prefabs)
 * [Scripts](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-Scripts)
 * [Video & Sounds](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-Video-&-Sound)
+* [Scriptable Objects](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-Scriptable-Objects)
 
 ### Other
 
