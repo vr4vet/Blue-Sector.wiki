@@ -123,25 +123,23 @@ This prefab resembles a salmon that is unfit for human consumption, and should b
 The `GameManager` prefab is an empty GameObject with a `GameManager` script component. To initialize the monobehaviour script it needs to be attached to a GameObject in scene, which is the purpose of the prefab. There exists one `GameManager` object in each scene.
 
 ## Scripts
-All of the project scripts are monobehaviour, including our GameManager.
+All of the project scripts are monobehaviour, including our GameManager. Here are some important information about some of the scripts. For more details about these scripts and other scripts in the project, see comments in code.
 
 ### `GameManager`
 The GameManager keeps track of the player's progress and the state of the simulation throughout the Fish Factory.
 Some important things to note:
 - The GameManager is a Singleton, meaning that only one instance of the GameManager can exist at any given time.
-- The GameManager is also a MonoBehaviour, meaning that it should be attached to a GameObject in the Unity Editor. This exists as the prefab `GameManager`.
 - The GameManager should be present in every scene, and should not be destroyed when loading a new scene to ensure persistence of the player's progress.
 
 ### `FactoryFishSpawner`
 The FactoryFishSpawner is used to spawn the fish prefab in varying sizes and with varying textures.
 Some important things to note:
-- The FactoryFishSpawner contains a number of serialized fields that allows for the tweaking of spawning parameters in the Unity Editor.
 - "Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
 - "Toggle fish gutting chance" should only be toggled for the spawners spawning fish for the gutting station. The "successful gutting", "incomplete gutting" and "bad gutting" percentages works the same way as the "alive", "bad" and "stunned" percentages.
 - Big variations in size does not work well with the FishFactorySalmon prefab, as the armature objects do not resize properly.
 
 ### `FactoryFishState`
-The `FactoryFishState` is used to make and assign states to the fish as well as containing methods to change the states when needed and a function to move fish that are alive. Some improtant things to note:
+The `FactoryFishState` is used to make and assign states to the fish as well as containing methods to change the states when needed and a function to move fish that are alive. Some important things to note:
 - The script is attached to the `FishFactorySalmon` and the `FishFactoryBadFish` as a component.
 - The function `CutFishGills` is used in the bleeding station to check if the user has cut the fish gills on a fish with the correct state and will give feedback and change the state accordingly. 
 
@@ -155,28 +153,26 @@ The `FishSortingButton` script is used on the buttons on the sorting machine pre
 The `FishSortingTrigger` script is used with the sorting machine prefab to check if the fish has been sorted correctly, and to open the correct door to let the fish slide down onto the conveyor. Some important things to note:
 - The `_door` variable is a serialize field that maps a trigger to the door it opens.
 
+### `CutFish`
+This script holds boilerplate code for linking gill and body related scripts to knife and fish state. This keeps our code DRY. It also has a method called `cutEvent`which can handle both gill- and body cuts.
+
 ### `CutFishBody`
-The script `CutFishBody` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a wrong cut.
+The script `CutFishBody` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a wrong cut. It inherits the method from `CutFish`
 
 ### `CutFishGill`
-The script `CutFishGill` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a correct cut.
+The script `CutFishGill` call the method `"cutEvent"` if the knife collides with the trigger box the script is a component of. This will be registered as a correct cut. `CutFish`
 
 ### `StunFish`
-The script `StunFish` is used on the `StunMachine` prefab to stun fish that are alive. Some improtant things to note:
-
-- The `StunFish` script is attached to the trigger box on the `StunMachine` prefab.
-- The script will compare the state of the fish and play a either a correct or incorrect sound
+The script `StunFish` is used on the `StunMachine` prefab to stun fish that are alive.
 
 ### `DiscardBadFish`
-The `DiscardBadFish` script is used to allow the player to discard fish that has gone bad or are dead. Some improtant things to note:
-
+The `DiscardBadFish` script is used to allow the player to discard fish that has gone bad or are dead. Some important things to note:
 - The `DiscardBadFish` script is placed as a component on an invisible trigger box inside the discard tub model. 
-- The variable `"destroyFishTreshold"` alows the discard box to acumulate a set number of fish instead of deleting them instanty. This treshold can be adjusted in the editor.
+- The variable `"_destroyFishTreshold"` allows the discard box to accumulate a set number of fish instead of deleting them instantly. This threshold can be adjusted in the editor.
 
 ### `KnifeState`
-The `KnifeState` script determines if the knife should chip and changes the blade model to a chiped blade. Some improtant things to note:
-
-- The `"durabilityCount"` is set to 5 as default but can be changed in the editor or can be assigned a random value.
+The `KnifeState` script determines if the knife should chip and changes the blade model to a chipped blade. Some important things to note:
+- The `"_durabilityCount"` is set to 5 as default but can be changed in the editor or can be assigned a random value.
 
 ## Videos
 The project utilizes the 360-video prefab from VR4VET core, to display real-life footage of the scenes within the factory. We currently have two videos; one for the bleeding station and another video showcasing the quality assurance process.
@@ -197,56 +193,85 @@ The `taskComplete` sound was intended to play after all tasks in a scene was com
 #### `click2` 
 The `click2` sound plays when a fish is spawned and "gutted" in the gutting machine. This sound is located in the 'Assets/BNG Framework/Sounds' folder. 
 
-## Animations
-
-#### `aliveFish`
-The `aliveFish` animation makes fish spawned with vaitable *current state* = "Alive" move and wiggle. 
-
-## Materials
-
-* Ulike materialer brukes på ulike deler
-
 ## Scriptable Objects
 Scriptable Objects to save states in the hierarchy of **Tasks** < **Sub tasks** < **Skills**. 
 
 ### Skills
+
 #### *Bleeding Station*
+
 ##### `Bad fish disposal`
+
 Throw bad fish in the designated spot. 
+
+
 ##### `Cutting accuracy`
+
 Accuracy of the gill cut.
-##### `Slaughter overwiev`
+
+
+##### `Slaughter overview`
+
 How well the user has bled all the fish, stunned alive fish, stunned alive fish and disposed bad fish. 
+
+
 #### *HSE Room*
+
 ##### `Health, safety and environment`
+
 How well the user has prepared before entering the fish processing facility.
 
+
 ### SubTasks
+
 #### *Bleeding Station*
+
 ##### `Bleed the fish`
+
 Grab the knife and cut a wound at the gills of the stunned fish.
+
+
 ##### `Stun alive fish`
+
 Alive fish should be stunned before bleeding. 
+
+
 ##### `Throw bad fish`
+
 Throw fish not suitable for consumption in designated tub. 
 
+
 #### *HSE Room*
+
 ##### `Clean shoes`
-Clean boots by placing boots in sink and scrub with scrubber under the focet. 
+
+Clean boots by placing boots in sink and scrub with scrubber under the faucet. 
+
+
 ##### `Get earprotection and shoes`
+
 Get the earprotectors and shoes next to the hand cleaning machine. 
+
+
 ##### `Wash hands`
+
 Wash hand by putting both hands in the automated washing machine. 
 
-### Tasks
-#### *Bleeding Station*
-##### `Slaughter of the fish`
-Stun alive fish, bleed stunned fish and throw bad fish in tub.
-#### *HSE Room*
-##### `Get ready`
-Get earprotection and shoes, wash hands and clean shoes
 
-## Textures
+### Tasks
+
+#### *Bleeding Station*
+
+##### `Slaughter of the fish`
+
+Stun alive fish, bleed stunned fish and throw bad fish in tub.
+
+
+#### *HSE Room*
+
+##### `Get ready`
+
+Get earprotection and shoes, wash hands and clean shoes
 
 
 # Unit tests
