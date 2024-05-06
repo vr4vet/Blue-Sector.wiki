@@ -131,29 +131,19 @@ Some important things to note:
 - The GameManager is a Singleton, meaning that only one instance of the GameManager can exist at any given time.
 - The GameManager is also a MonoBehaviour, meaning that it should be attached to a GameObject in the Unity Editor. This exists as the prefab `GameManager`.
 - The GameManager should be present in every scene, and should not be destroyed when loading a new scene to ensure persistence of the player's progress.
-- The GameManager is connected to the `AudioManager` prefab to play sound effects. The AudioManager prefab should therefore also be present in every scene.
-- The GameManager will dynamically find the AudioManager object in the scene, as well as the game objects for the player's hands, to ensure that the player's gloves are set correctly.
 
 ### `FactoryFishSpawner`
 The FactoryFishSpawner is used to spawn the fish prefab in varying sizes and with varying textures.
 Some important things to note:
-- The FactoryFishSpawner is made to use the `FishFactorySalmon` prefab.
 - The FactoryFishSpawner contains a number of serialized fields that allows for the tweaking of spawning parameters in the Unity Editor.
-- If the "alive fish percent" is set to 100% only alive fish will spawn regardless of what the "bad fish percent" is set to.
-- Alive fish will move around, per the `AliveFish` method in `FactoryFishState` script.
-- The "stunned fish percent" is set as 100% - ("bad fish percent" + "alive fish percent"), if the two latter are more than 100% no stunned fish will spawn.
 - "Toggle fish tier" should be toggled on in the QA station, but only for the spawners spawning fish for the sorting machine. The "tier 1", "tier 2" and "tier 3" percentages works the same way as the "alive", "bad" and "stunned" percentages.
-- The changing of fish tiers change the texture of the original FishFactorySalmon prefab, while the bad fish uses a different prefab (`FishFactoryBadFish`).
 - "Toggle fish gutting chance" should only be toggled for the spawners spawning fish for the gutting station. The "successful gutting", "incomplete gutting" and "bad gutting" percentages works the same way as the "alive", "bad" and "stunned" percentages.
 - Big variations in size does not work well with the FishFactorySalmon prefab, as the armature objects do not resize properly.
 
 ### `FactoryFishState`
 The `FactoryFishState` is used to make and assign states to the fish as well as containing methods to change the states when needed and a function to move fish that are alive. Some improtant things to note:
-
 - The script is attached to the `FishFactorySalmon` and the `FishFactoryBadFish` as a component.
 - The function `CutFishGills` is used in the bleeding station to check if the user has cut the fish gills on a fish with the correct state and will give feedback and change the state accordingly. 
-- The function `CutFishBody` is used to change the state of the fish to `"BadCut"` if the user miss the gill hitbox.
-- The function `AliveFish` use a coroutine to move the fish that has the `"Alive"` state. This is done by applying a global transform force
 
 ### `FishSortingButton`
 The `FishSortingButton` script is used on the buttons on the sorting machine prefab in order to change the active tier the fish gets put into. Some improtant things to note:
