@@ -4,15 +4,6 @@ FishFactory is a subsystem of blue-sector, which runs a simulation of several ta
 # Assets
 The simulation is comprised of several assets, in multiple categories. These assets, except for scenes, are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: *Prefabs*, *Sounds*, *Materials*.
 
-## Scenes
-The project is divided into three different scenes, representing different sections of the factory:
-
-* Health Security and Enviroment room, `HSEroom.unity`
-* Bleeding station, `BleedingStation.unity`
-* Quality Assurance station, `QAstation.unity`
-
-Each scene uses the NPC prefab as guides to help the user understand what objectives there is to do, as well as why these steps are important in the factory. Each room has one main objective, which can be divided into several subtasks.
-
 ### Bleeding
 The bleeding station was the first scene to be implemented, and contains one main objective: Bleed fish in a humane way. Bleeding the fish is heavily reliant on the knife prefab. The main objective can be deconstructed into the following instructions: 
 * You should cut the gills of unconscious fish.
