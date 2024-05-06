@@ -1,6 +1,8 @@
 
 
-The project structure is untidy at the moment, but it will be improved before cessation of the bachelor project spring 2024. Currently the folder structure is as following:
+The project structure is untidy at the moment. The simulation is comprised of several assets, in multiple categories. Most of these assets are located in the Resources folder for quick access using the `Resources.load()`. Within the resources folder each category of assets has its own folder. The folders are named: *Prefabs*, *Sounds*, *Materials*.
+
+Currently the folder structure is as following:
 ```
 📦FishFactory
  ┣ 📂Animations
