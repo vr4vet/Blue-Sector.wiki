@@ -1,5 +1,7 @@
 # Blue Sector Wiki
 
+* [Home](https://github.com/vr4vet/Blue-Sector/wiki/)
+
 ## Fish Factory
 
 * [url](http://)
