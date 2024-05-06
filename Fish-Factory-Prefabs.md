@@ -11,3 +11,6 @@ This prefab resembles a salmon that is unfit for human consumption, and should b
 
 ## `GameManager`
 The `GameManager` prefab is an empty GameObject with a `GameManager` script component. To initialize the monobehaviour script it needs to be attached to a GameObject in scene, which is the purpose of the prefab. There exists one `GameManager` object in each scene.
+
+## `AudioManager`
+The `AudioManager` prefab is an empty GameObject with a `AudioSource` component. The purpose of the AudioManager is to play sound effects based on the player's actions. Eg. play a encouraging sound effect when the player does something correct at a station. There should exist one `AudioManager` object in every scene. The `GameManager` will dynamically find the object if it is present in the scene at initial load - and control audio effects on the `AudioSource` component when required.
