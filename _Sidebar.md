@@ -3,19 +3,16 @@
 * [Home](https://github.com/vr4vet/Blue-Sector/wiki/)
 
 ## Fish Factory
-
-* [Project structure](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-project-structure)
-* [url](http://)
-* [url](http://)
+FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a farmed Atlantic salmon processing facility.
 
 ### Components
-
-* [url](http://)
+* [Scenes](https://github.com/vr4vet/Blue-Sector/wiki/Fish-factory-scenes)
 * [url](http://)
 
 ### Other
 
 * [url](http://)
+* [File structure](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-project-structure)
 
 ## Fish Feeding
 Wiki to be implemented in sidebar
