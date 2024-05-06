@@ -4,7 +4,7 @@
 
 ## Fish Factory
 
-* [url](http://)
+* [Project structure](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-project-structure)
 * [url](http://)
 * [url](http://)
 
