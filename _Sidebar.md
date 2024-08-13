@@ -3,6 +3,7 @@
 * [Home](https://github.com/vr4vet/Blue-Sector/wiki/)
 ### Components
 * [Inventory Manager](https://github.com/vr4vet/Blue-Sector/wiki/Inventory-manager)
+* [New updated tablet](https://github.com/vr4vet/Blue-Sector/wiki/New-updated-tablet)
 
 ## Fish Factory
 FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a farmed Atlantic salmon processing facility.
