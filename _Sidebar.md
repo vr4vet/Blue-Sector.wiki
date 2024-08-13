@@ -1,6 +1,7 @@
 # Blue Sector Wiki
 
 * [Home](https://github.com/vr4vet/Blue-Sector/wiki/)
+### Components
 * [Inventory Manager](https://github.com/vr4vet/Blue-Sector/wiki/Inventory-manager)
 
 ## Fish Factory
