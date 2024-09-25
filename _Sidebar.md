@@ -28,6 +28,14 @@ The fish factory is a subsystem of blue-sector, which runs a simulation of sever
 * [File structure](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-project-structure)
 
 ## Fish Feeding
-Fish feeding is a subsystem of blue-sector, which runs a simulation of feeding a salmon in a fish farming facility.
+Fish feeding is a subsystem of blue-sector, which runs a simulation of feeding salmon in a fish farming facility.
 
-* [Home](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Feeding)
+* [Audio](https://github.com/vr4vet/Blue-Sector/wiki/Audio)
+* [Fish](https://github.com/vr4vet/Blue-Sector/wiki/Fish)
+* [FishSystem](https://github.com/vr4vet/Blue-Sector/wiki/Fish-System)
+* [MerdCamera](https://github.com/vr4vet/Blue-Sector/wiki/MerdCamera)
+* [MerdControls](https://github.com/vr4vet/Blue-Sector/wiki/MerdControls)
+* [MerdHologram](https://github.com/vr4vet/Blue-Sector/wiki/MerdHologram)
+* [Modes](https://github.com/vr4vet/Blue-Sector/wiki/Modes)
+* [Scoring](https://github.com/vr4vet/Blue-Sector/wiki/Scoring)
+* [Tutorial](https://github.com/vr4vet/Blue-Sector/wiki/Tutorial)
