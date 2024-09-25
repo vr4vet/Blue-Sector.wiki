@@ -4,7 +4,7 @@ Some of the prefabs in this scene is collected from VR4VET core, such as the tab
 This is the fish which is involved in the condition factor and (upcoming) dissection tasks. It uses the same model and rigging as those in the Welfare and Factory scenarios.
 
 ## `MicroscopeComplete`
-This is the microscope which the player uses to analyse the plankton sample. A microscope slide must be placed onto its snap zone in order for it to display an image. It has a touchscreen interface (the MicroscopeMonitor prefab), which can also responds to player's laser pointers, which can pan and magnify the plankton sample, and adjust the panning speed.
+This is the microscope which the player uses to analyse the plankton sample. A microscope slide must be placed onto its snap zone in order for it to display an image. It has a touchscreen interface (the MicroscopeMonitor prefab), which also responds to player's laser pointers, which can pan and magnify the plankton sample, and adjust the panning speed.
 
 ## `MicroscopeSlide`
 This is a standard microscope slide, which either contains one or several images. To explain very simply: If it contains one image, the microscope will simply magnify this image - if it contains multiple images, the microscope will swap image when magnifying.
