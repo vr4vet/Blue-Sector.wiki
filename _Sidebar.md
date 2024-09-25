@@ -5,8 +5,16 @@
 * [Inventory Manager](https://github.com/vr4vet/Blue-Sector/wiki/Inventory-manager)
 * [New updated tablet](https://github.com/vr4vet/Blue-Sector/wiki/New-updated-tablet)
 
+## Fish Laboratory
+The fish laboratory is a subsystem of blue-sector, which runs a simulation of tasks related to analysing the health of the salmon population in a fish farm.
+
+### Components
+* [Scenes](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Laboratory-scenes)
+* [Prefabs](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Laboratory-Prefabs)
+* [Scripts](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Laboratory-Scripts)
+
 ## Fish Factory
-FishFactory is a subsystem of blue-sector, which runs a simulation of several tasks at a farmed Atlantic salmon processing facility.
+The fish factory is a subsystem of blue-sector, which runs a simulation of several tasks at a farmed Atlantic salmon processing facility.
 
 ### Components
 * [Scenes](https://github.com/vr4vet/Blue-Sector/wiki/Fish-factory-scenes)
