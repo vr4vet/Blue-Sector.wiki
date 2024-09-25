@@ -9,9 +9,9 @@ necessary data from the parent FishSystem component.
 ## Behaviour
 
 The fish component swims randomly when idle (before game is started, or when
-game is completed), swim up when hungry and return when full.
+game is completed), swim up when hungry if fed, and return when full.
 These states are decided by the parent FishSystem component.
-New random directions are generated every 3rd second.
+New random directions are generated when its current target is reached.
 
 ## LOD Group
 
