@@ -28,4 +28,6 @@ The fish factory is a subsystem of blue-sector, which runs a simulation of sever
 * [File structure](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Factory-project-structure)
 
 ## Fish Feeding
+Fish feeding is a subsystem of blue-sector, which runs a simulation of feeding a salmon in a fish farming facility.
+
 * [Home](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Feeding)
