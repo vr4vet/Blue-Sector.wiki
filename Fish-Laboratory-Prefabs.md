@@ -7,7 +7,7 @@ This is the fish which is involved in the condition factor and (upcoming) dissec
 This is the microscope which the player uses to analyse the plankton sample. A microscope slide must be placed onto its snap zone in order for it to display an image. It has a touchscreen interface (the MicroscopeMonitor prefab), which also responds to player's laser pointers, which can pan and magnify the plankton sample, and adjust the panning speed.
 
 ## `MicroscopeSlide`
-This is a standard microscope slide, which either contains one or several images. To explain very simply: If it contains one image, the microscope will simply magnify this image - if it contains multiple images, the microscope will swap image when magnifying.
+This is a standard microscope slide, which either contains one or several images. To explain very briefly: If it contains one image, the microscope will simply magnify this image - if it contains multiple images, the microscope will swap image when magnifying.
 
 ## `MicroscopeSlideWithGrid`
 This is the kind of microscope slide which is typically used to count plankton. It displays a grid where each cell is a different image. The microscope treats this like a MicroscopeSlide with one image; it magnifies the entire grid without changing anything. 
