@@ -11,7 +11,6 @@ The fish laboratory is a subsystem of blue-sector, which runs a simulation of ta
 ### Components
 * [Scenes](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Laboratory-scenes)
 * [Prefabs](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Laboratory-Prefabs)
-* [Scripts](https://github.com/vr4vet/Blue-Sector/wiki/Fish-Laboratory-Scripts)
 
 ## Fish Factory
 The fish factory is a subsystem of blue-sector, which runs a simulation of several tasks at a farmed Atlantic salmon processing facility.
