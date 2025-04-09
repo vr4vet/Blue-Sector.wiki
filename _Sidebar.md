@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/vr4vet/Blue-Sector/wiki/)
 ### Components
+* [Game Manager](https://github.com/vr4vet/Blue-Sector/wiki/GameManager)
 * [Inventory Manager](https://github.com/vr4vet/Blue-Sector/wiki/Inventory-manager)
 * [New updated tablet](https://github.com/vr4vet/Blue-Sector/wiki/New-updated-tablet)
 ### Accessibility
