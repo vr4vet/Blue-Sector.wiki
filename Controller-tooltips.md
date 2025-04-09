@@ -1,4 +1,4 @@
-The controller tooltips feature makes the player's hands turn into Quest hand controllers when within grabbing distance of a configured object. The buttons that are used to interact with the object are then labelled with the corresponding action. Each hand's vicinity is scanned for such objects several times a second, and the closest object determines which buttons and actions to label.
+The controller tooltips feature makes the player's hands turn into Quest hand controllers when within grabbing distance of a configured object. The buttons that are used to interact with the object are then labelled with the corresponding action. Each hand's vicinity is scanned for such objects several times a second, and the closest object determines which buttons and actions to label. This feature is toggled from [the Main Menu's controller tooltip toggle](https://github.com/vr4vet/Blue-Sector/wiki/Accessibility-settings-page)
 
 <img src="https://github.com/user-attachments/assets/04cf37dd-95be-4abc-b335-3e3bc1fb0743" alt="Tooltip labelling the grab button on the left hand controller" width="600">
 
