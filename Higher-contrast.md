@@ -1,4 +1,6 @@
 The higher contrast toggle invokes an event that all ContrastModifier.cs scripts listen to. The script assumes that the canvas elements follow VR4VET's colour palette.
+
+  
 <img src="https://github.com/user-attachments/assets/a09f1a6c-808d-4a1e-bb1f-9523f1537bb7" alt="Default contrast" height="300">
 <img src="https://github.com/user-attachments/assets/c08db141-42e7-4516-8535-7e33b3399f57" alt="High contrast" height="300">
 
