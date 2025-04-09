@@ -6,6 +6,7 @@
 * [New updated tablet](https://github.com/vr4vet/Blue-Sector/wiki/New-updated-tablet)
 ### Accessibility
 * [Controller tooltips](https://github.com/vr4vet/Blue-Sector/wiki/Controller-tooltips)
+* [Higher contrast](https://github.com/vr4vet/Blue-Sector/wiki/Higher-contrast)
 
 ## Reception Scene
 The reception scene is the first scene the player will find themselves in after the application has started. It serves as a central hub between the different work place scenarios.
