@@ -1,0 +1,6 @@
+The GameManager keeps track of the player's progress and the state of the simulation throughout the application, and can be a convenient place for other scripts to get relevant information/components of the player and game. It was originally created for the Fish Factory scenario, but has since been expanded and is used in all scenes, for example for setting the player's position when traveling from one scene to another.
+Some important things to note:
+- The GameManager is a Singleton, meaning that only one instance of the GameManager can exist at any given time.
+- The GameManager should be present in every scene, and should not be destroyed when loading a new scene to ensure persistence of the player's progress.
+- The GameManager is connected to the AudioManager object in every scene to play sound effects. The AudioManager prefab should therefore be present in every scene.
+- The GameManager will dynamically find the AudioManager object in the scene, as well as the game objects for the player's hands, to ensure that the player's gloves are set correctly.
