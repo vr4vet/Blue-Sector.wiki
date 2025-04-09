@@ -5,6 +5,7 @@
 * [Inventory Manager](https://github.com/vr4vet/Blue-Sector/wiki/Inventory-manager)
 * [New updated tablet](https://github.com/vr4vet/Blue-Sector/wiki/New-updated-tablet)
 ### Accessibility
+<!-- This is an unused image of the main menu accessibility settings <img src="https://github.com/user-attachments/assets/1b7b3d09-97fb-4f22-b8c5-d4251ad4515b" alt="The pause menu's accessibility page" width="600"> -->
 * [Controller tooltips](https://github.com/vr4vet/Blue-Sector/wiki/Controller-tooltips)
 * [Higher contrast](https://github.com/vr4vet/Blue-Sector/wiki/Higher-contrast)
 * [Larger text size](https://github.com/vr4vet/Blue-Sector/wiki/Larger-text-size)
