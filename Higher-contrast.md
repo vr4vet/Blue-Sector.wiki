@@ -1,4 +1,4 @@
-The higher contrast toggle invokes an event that all ContrastModifier.cs scripts listen to. The script assumes that the canvas elements follow VR4VET's colour palette.
+[The Main Menu's higher contrast toggle](https://github.com/vr4vet/Blue-Sector/wiki/Accessibility-settings-page) invokes an event that all ContrastModifier.cs scripts listen to. The script assumes that the canvas elements follow VR4VET's colour palette.
 
   
 <img src="https://github.com/user-attachments/assets/a09f1a6c-808d-4a1e-bb1f-9523f1537bb7" alt="Default contrast" height="300">
