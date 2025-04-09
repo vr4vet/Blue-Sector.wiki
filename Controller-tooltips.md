@@ -3,7 +3,7 @@ The controller tooltips feature makes the player's hands turn into Quest hand co
 <img src="https://github.com/user-attachments/assets/04cf37dd-95be-4abc-b335-3e3bc1fb0743" alt="Tooltip labelling the grab button on the left hand controller" width="600">
 
 ### Settings
- - **Always label teleport:** Toggles whether the left hand controller's stick will be labelled as "teleport" when not intersecting with objects.
+ - **Always label teleport:** Toggles whether the left hand controller's stick will be labelled as "teleport" when not intersecting with objects. See [Main Menu accessibility page](https://github.com/vr4vet/Blue-Sector/wiki/Accessibility-settings-page).
 
 ### How to set up
 First place the prefab ControllerToolTipManager into the scene, then drag the scene's Main Menu instance into the Main Menu field:
