@@ -1,4 +1,4 @@
-The larger text size toggle invokes an event that all MenuLargerTextModeApplier.cs scripts listen to.
+This feature can adjust text and/or UI elements' position, scale, width and height. It is toggled in [the Main Menu's larger text size toggle](https://github.com/vr4vet/Blue-Sector/wiki/Accessibility-settings-page) 
 <img src="https://github.com/user-attachments/assets/6c9a5309-8674-4f5b-9aaf-ca17742053ef" alt="Default text size" width="900">
 <img src="https://github.com/user-attachments/assets/f5ca19a8-3595-4544-a7d1-0b133b9a3061" alt="Larger text size" width="900">
 
