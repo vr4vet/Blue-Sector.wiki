@@ -1,10 +1,10 @@
-## ActionManager
+# ActionManager
 
 A singleton “logger” MonoBehaviour that tracks player interactions, task progress, chat history, and idle time between tasks, then packages it all into an `UploadDataDTO` for `AIRequest` to send to [Chat-Service](https://github.com/vr4vet/chat-service/wiki)
 
 ---
 
-### 🔧 Setup & Dependencies
+### Setup & Dependencies
 
 * **Prefab:** `ActionManager`, located in `VR4VET/Components/ActionManager`
 * **Required Components on the GameObject:**
@@ -19,7 +19,7 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
 
 ---
 
-### 🔔 Event Hooks
+### Event Hooks
 
 1. **Scene Changes**
    * Registers `SceneManager.sceneLoaded` → `OnSceneLoaded`
@@ -35,35 +35,45 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
 > * Register listeners in `OnEnable()`
 > * Unregister in `OnDisable()`
 > * Implement your handler methods on the same pattern.
-***
-
 
 ---
 
-### ✅ Task Tracking & Logging
+### Task Tracking & Logging
 
 * **Hierarchy:**
   
+
 ```
-  Task.Task
-   └─ Task.Subtask
-       └─ Task.Step
+  Task (ScriptableObject)
+   └─ Subtask (ScriptableObject)
+       └─ Step (ScriptableObject)
 ```
-* **Initialize:**
-  Call `ActionManager.Instance.LogTaskHierarchy(List<Task.Task> tasks)` once a task list is ready.
+
+* **Initialization:**
+  - Call `ActionManager.Instance.LogTaskHierarchy(taskList)` after your `TaskHolder` has loaded or reset the list of tasks.
+  - `taskList` should be a `List<Task.Task>` (as used in `WatchManager` and `TaskHolder`).
+
 * **Step Completion:**
-  External task runner `WatchManager should calls:
+  - When a step is completed (typically from `WatchManager.CompleteStep`), call:
+
+```csharp
+ActionManager.Instance.LogStepCompletion(finishedStep);
+```
+  - `finishedStep` should be a reference to the completed `Task.Step` instance.
+
+* **Summary Generation:**
+  - To generate a progress summary (for display in the tablet UI, for example), call:
   
 ```csharp
-  ActionManager.Instance.LogStepCompletion(finishedStep);
+ActionManager.Instance.TaskSummary();
 ```
-* **Summary Generation:**
-  * Call `ActionManager.Instance.TaskSummary()` (e.g. via in-VR Tablet UI button).
-  * Generates `LatestSummary` (HTML-formatted string) with colored progress stats.
+  - The summary is stored in `ActionManager.Instance.LatestSummary` as an HTML-formatted string with colored progress stats
+
+_(this should be updated to Text Fields on gameObjects or the like... at least it shouldn't be in the `ActionManager`...._
 
 ---
 
-### 🗣️ Chat & AI Integration
+### Chat & AI Integration
 
 * **Global Chat Logs:**
   * Add messages via `AddChatMessage(Message msg)`
@@ -82,14 +92,14 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
 
 ---
 
-### ☁️ UploadData & Networking
+### UploadData & Networking
 
 * **Data Collector:**
   * All info is built into `_uploadData` (type `UploadDataDTO`)
   * Sent to `AIRequest` when conversing with an NPC
 ---
 
-### 🧩 Customization & Extension
+### Customization & Extension
 
 * **Recording Custom Actions:**
   
@@ -100,8 +110,9 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
   // Optionally trim:
   // ActionManager.Instance.ShortenList(ActionManager.Instance.GetUploadData().user_actions, 20);
 ```
+---
 
-### 🧪 Debugging & Troubleshooting
+### Debugging & Troubleshooting
 
 * **Common Warnings:**
   * *“IdleTimer component not found…”* → add `IdleTimer` to prefab
