@@ -1,1 +1,1 @@
-Information regaring this can be found in the VR4VET wiki
+Information regarding this can be found in the [VR4VET wiki](https://github.com/vr4vet/vr4vet/wiki/NPC-AI)
