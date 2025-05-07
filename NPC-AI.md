@@ -1,11 +1,14 @@
-**THIS SHOULD PROBABLY REPLACE THE NPC AI IN THE VR4VET WIKI WHEN APPROPRIATE** [VR4VET wiki](https://github.com/vr4vet/vr4vet/wiki/NPC-AI), however I will have it here as of now since I lack premission to post it there.
+
+***
+
+**THIS SHOULD PROBABLY REPLACE THE AI NPC IN THE VR4VET WIKI WHEN APPROPRIATE** [VR4VET wiki](https://github.com/vr4vet/vr4vet/wiki/NPC-AI), however I will have it here as of now since I lack permission to post it there.
+
+***
 
 
+AI NPC is a prefab variant of the existing [NPC prefab](https://github.com/vr4vet/vr4vet/wiki/NPC) that adds the ability for a user to converse with set NPCs in the game world. It adheres to look and feel of the existing dialogue box, and since it is a prefab variant it will update along with new features. The prefab variant allows spoken conversations in-between scripted dialogue. Here the user can ask the AI NPC about various questions regarding the environment around them, the tasks at hand and whatever else is tracked by the [ActionManager](https://github.com/vr4vet/Blue-Sector/wiki/ActionManager), or other information in the [RAG](https://github.com/vr4vet/chat-service/wiki/RAG-Service).
 
-
-NPC AI is a prefab variant of the existing [NPC prefab](NPC.md) that adds the ability for user to converse with set NPCs in the game world. It adheres to look of the existing dialogue box since it is a prefab variant and allows spoken conversations in-between scripted dialogue. Here the user can ask the AI NPC about various questions regarding the enviourment around them, the tasks at hand and whatever else is tracked by the [ActionManager](link to be confirmed), or other information in the [RAG](link to be confirmed).
-
-The AI NPC prefab variant makes the scripted dialogues dynamic, by allowing the user to converse with the NPC at any point where there is an interruptible element set, and to continue the conversation after they are done asking questions. The **TranscriptionManager GameObject** handles the transcription, either by sending the query to a backend ([Chat-Service](PLACEHOLDER_LINK_TO_CHAT_SERVICE_WIKI_HOME)) to be transcribed, or by transcribing it locally. *which is very slow*.
+The AI NPC prefab variant makes the scripted dialogues dynamic, by allowing the user to converse with the NPC at any point where there is an interruptible element set, and to continue the conversation after they are done asking questions. The **TranscriptionManager GameObject** handles the transcription, either by sending the query to a backend ([Chat-Service](https://github.com/vr4vet/chat-service/wiki)) to be transcribed, or by transcribing it locally. *which is very slow*.
 
 ![NPC telling the user to press B to converse](https://github.com/user-attachments/assets/542939d7-ecbf-4975-8791-1df357da2f0c)
 
@@ -13,26 +16,26 @@ In the image above we can see an example of a scripted conversation that allows 
 
 ![NPC listening to the user](https://github.com/user-attachments/assets/b73a1175-ce02-4542-88ce-007e885feb29)
 
-Upon pressing the 'B' button as instructed (or 'E' on the keyboard if running it in unity editor), a microphone icon will be animated in the top middle of the dialogue box. The NPC AI is scripted to play a thinking animation, however this does not work as of 07.05.2025 as there is some work to be done with the animation handling.
+Upon pressing the 'B' button as instructed (or 'E' on the keyboard if running it in unity editor), a microphone icon will be animated in the top middle of the dialogue box. The AI NPC is scripted to play a thinking animation, however this does not work as of 07.05.2025 as there is some work to be done with the animation handling.
 
 ![NPC replying to the user](https://github.com/user-attachments/assets/f419dcc0-416f-441a-a58e-c707c2c5e5b2)
 
-After receiving a response from [Chat-Service](PLACEHOLDER_LINK_TO_CHAT_SERVICE_WIKI_HOME) based on what the user said, the response will be shown in the dialogue box and spoken via the [Text-To-Speech system](NPC.md#text-to-speech-system). Here the AI NPC has been given context about their specific role, in addition to the [Chat-Service](PLACEHOLDER_LINK_TO_CHAT_SERVICE_WIKI_HOME) Base-Prompt and other relevant information about their environment.
+After receiving a response from [Chat-Service](https://github.com/vr4vet/chat-service/wiki) based on what the user said, the response will be shown in the dialogue box and spoken via the [Text-To-Speech system](NPC.md#text-to-speech-system). Here the AI NPC has been given context about their specific role, in addition to the [Chat-Service](https://github.com/vr4vet/chat-service/wiki) Base-Prompt and other relevant information about their environment.
 
 ![Transcript of user speech](https://github.com/user-attachments/assets/cd481628-fb0c-42f4-b78a-2e0371816268)
 
-While awaiting the response, the dialogue box will show a loading animation, and the user can see a transcript of what they said as subtitles via the `SubtitlesUI GameObject` after receiving it back from the [Chat-Service](PLACEHOLDER_LINK_TO_CHAT_SERVICE_WIKI_HOME) backend.
+While awaiting the response, the dialogue box will show a loading animation, and the user can see a transcript of what they said as subtitles via the `SubtitlesUI GameObject` after receiving it back from the [Chat-Service](https://github.com/vr4vet/chat-service/wiki) backend.
 
-# How to import NPC AI to other projects
+# How to import AI NPC to other projects
 To be updated..
 <!--
-1. Download the NPC AI .unitypackage and Whisper .zip files from [releases](https://github.com/vr4vet/vr4vet/releases/tag/npcai-v1.0).
+1. Download the AI NPC.unitypackage and Whisper .zip files from [releases](https://github.com/vr4vet/vr4vet/releases/tag/npcai-v1.0).
 2. In Unity, go to Assets -> Import Package -> Custom Package, then select the .unitypackage file you downloaded.
 3. Unzip the Whisper folder you downloaded.
 4. In Unity, go to Window -> Package Manager -> + -> Add package from disk, then select the .json file within the Whisper folder.
 5. As the NPC uses OpenAI, it is neccesary to include an OpenAI key in the project. To do this, create a new .env file at root level. Then write "OPENAI_API_KEY = your key" without the quotation marks and hit save. It will look something like pictured below.
 ![ENV](https://github.com/user-attachments/assets/07b3a8a8-c163-4560-8c54-0b92d946cff7) 
-6. That's it. In the event of any errors, the "How to setup NPC AI from scratch" section prove helpful.
+6. That's it. In the event of any errors, the "How to setup AI NPC from scratch" section prove helpful.
 -->
 
 ## Importing to Blue Sector
@@ -42,16 +45,16 @@ The revised AI NPC has been built to adhere to the newest development build as o
 
 # How to add AI NPC features to your scene
 _Assumes you are on a non-deprecated branch or in [the branch](https://github.com/vr4vet/Blue-Sector/tree/NPC-Prefab-Improvements) ._
-1. In the scene you want to add an NPC AI prefab to, add the ![[Pasted image 20250507124931.png]] prefab located in `Assets/VR4VET/Components/NPC/Prefabs`
-2.  In the same scene, add the  ![[Pasted image 20250507124705.png]] prefab located in the same folder. 
-	![[Pasted image 20250507125330.png]]
+1. In the scene you want to add an AI NPC prefab to, add the ![SubtitleUI Prefab](https://github.com/user-attachments/assets/3d334554-2657-489f-b2d4-4ffe69128bda) prefab located in `Assets/VR4VET/Components/NPC/Prefabs`
+2.  In the same scene, add the ![Transcription Manager Prefab](https://github.com/user-attachments/assets/1d3b9d1b-a76f-4229-ba4c-9de2dcd4f61a) prefab located in the same folder. 
+	![Transcribe Component](https://github.com/user-attachments/assets/11f49c38-b4a7-49e5-9114-1b12e240e5c6)
 	- Drag the `Panel` and `Subtitle` GameObjects from the `SubtitleUI Prefab` into their respective slots in the `Transcribe.cs` component located on the `TranscriptionManager Prefab`
 	- Uncheck the "Use Server Transcription" Boolean if you wish to use local transcription.
-	![[Pasted image 20250507130015.png]]
-	- You should change the "Transcription API Url" settings, depending on what the IP-Address to the [Chat-Service](PLACEHOLDER_LINK_TO_CHAT_SERVICE_WIKI_HOME) transcription endpoint. This IP also has to be reflected in the `AIRequest.cs` file, which has to be set manually. Due to time constraints and uncertainty around server hosting, this was the best approach at the time.
-3. You now have the required Prefabs in the scene in order to make AI NPCs work. All that is needed now is to change the `NPCScriptable` object for the NPC you wish to have AI features. For this example I will make Larry in the Laboratory into an AI NPC. ![[Pasted image 20250507130605.png]]
-	- Navigate to the ![[Pasted image 20250507130714.png]] prefab in your scene and click on the `NPC Spawner` Component. Here you can add a Global Context Prompt for the AI NPCs in the scene. Which is behavior you want to apply to just the NPCs in this scene. 
-	![[Pasted image 20250507130959.png]]
+	![Server Transcription Manager Component](https://github.com/user-attachments/assets/5e762a27-0505-418e-904b-311c526124a8)
+	- You should change the "Transcription API Url" settings, depending on what the IP-Address to the [Chat-Service](https://github.com/vr4vet/chat-service/wiki) transcription endpoint. This IP also has to be reflected in the `AIRequest.cs` file, which has to be set manually. Due to time constraints and uncertainty around server hosting, this was the best approach at the time.
+3. You now have the required Prefabs in the scene in order to make AI NPCs work. All that is needed now is to change the `NPCScriptable` object for the NPC you wish to have AI features. For this example I will make Larry in the Laboratory into an AI NPC. ![NPCSpawner Component](https://github.com/user-attachments/assets/da8b862d-e3fc-4398-987d-4d8d59aa0699)
+	- Navigate to the ![NPCSpawnerGameObject](https://github.com/user-attachments/assets/bdeee793-97be-40bf-8907-3dcba109fb34) prefab in your scene and click on the `NPC Spawner` Component. Here you can add a Global Context Prompt for the AI NPCs in the scene. Which is behavior you want to apply to just the NPCs in this scene. 
+	![NpcScriptableObject](https://github.com/user-attachments/assets/0b48be8e-4913-4bb4-b240-071461b5fbed)
 	- Replace the `Npc Prefab` with the `NEW NPC AI` prefab.
 	- Choose if you want the chatlog with this NPC to be written into the global chat memory, making scripted and unscripted dialogue be a part of the "global memory" of AI NPCs
 	- Check `Is Ai Npc` to enable this NPC as a AI NPC, turning it into an NPC you can communicate with
@@ -79,15 +82,15 @@ OpenAI's Whisper offers a wide variety of languages, depending on which model yo
 
 <!--
 ## How to add more "No internet connection" audio files
-Currently when the user loses internet connection and attempts to converse with the NPC AIs, the audio "You do not have internet connection" will be played in the currently used language. Only one voice preset is used for this - which might not be the same as the one currently used by the NPC. To ensure all presets are covered, a total of 92 audio files will need to be downloaded and put in the Resources folder. Naturally, we felt this was exessive, but the possibility is still there. Some logic within the _AIRequest_ class will also need to be updated to allow this.
+Currently when the user loses internet connection and attempts to converse with the NPC AIs, the audio "You do not have internet connection" will be played in the currently used language. Only one voice preset is used for this - which might not be the same as the one currently used by the NPC. To ensure all presets are covered, a total of 92 audio files will need to be downloaded and put in the Resources folder. Naturally, we felt this was excessive, but the possibility is still there. Some logic within the _AIRequest_ class will also need to be updated to allow this.
 -->
 
 # Known problems
 * ~~Clicking the microphone button will briefly stutter the game. This is a know input issue in Unity 2019, and is patched in later versions. If the microphone is active constantly (say if the user happens to be on a video call while playing the game), the game will not stutter.~~ Seems as though this is not an issue anymore if you choose to do server transcription, there is a small, but fairly unnoticeable stutter when the microphone is first used.
-* ~~If the microphone button is not held down sufficiently long enough, Whisper will not be able to produce a transcript. The NPC AI will let the user know it did not understand them in this case. We reccommend informing users to hold down the microphone button for at least a second before speaking. Alternatively, the "Please check your microphone" response could be replaced by "Please ensure you are holding down the microphone button for a few seconds".~~ As with the problem before, it is not an issue here, however the user can send requests at a very fast phase. It is recommended that a check or a timeout function is implemented in order to mitigate spam.
+* ~~If the microphone button is not held down sufficiently long enough, Whisper will not be able to produce a transcript. The NPC AI will let the user know it did not understand them in this case. We recommend informing users to hold down the microphone button for at least a second before speaking. Alternatively, the "Please check your microphone" response could be replaced by "Please ensure you are holding down the microphone button for a few seconds".~~ As with the problem before, it is not an issue here, however the user can send requests at a very fast phase. It is recommended that a check or a timeout function is implemented in order to mitigate spam.
 * Whisper's "tiny" and "base" weights work well with English and German, but they are not great at interpreting Norwegian or Dutch. The accuracy can be improved by using larger weights, but this will come at the cost of processing time.
 - Some specialized scripts rely on the dialogue box and some strings, this might cause a problem if a string that is checked for is included in a LLM response.
-- The AI NPC can hallucinate and mistakenly refer to the player as the NPCs name. This can be fixed by having a more robust system in **ActionManager** (link to be confirmed) to send context of the request given from that NPC, and to do some prompt engineering for the base-prompt in [Chat-Service](PLACEHOLDER_LINK_TO_CHAT_SERVICE_WIKI_HOME)
+- The AI NPC can hallucinate and mistakenly refer to the player as the NPCs name. This can be fixed by having a more robust system in [**ActionManager**](ActionManager) to send context of the request given from that NPC, and to do some prompt engineering for the base-prompt in [Chat-Service](https://github.com/vr4vet/chat-service/wiki)
 
 # Coding conventions
 The [vr4vet coding conventions](https://github.com/vr4vet/vr4vet/wiki/Coding-Conventions) have mostly been followed~~, with the exception of variable names. Variable names in this package generally use camelCase, but references to the package's AI classes (i. e. AIConversationController.cs) are PascalCase and prepended with an underscore.~~ The names for variables which the old version used has mostly been refabricated to adhere to the coding conventions.
