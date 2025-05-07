@@ -6,4 +6,5 @@ Quynh-Lan Nguyen Pham\
 Markus Aleksander Råkil Johansen\
 Jon Pape Hallem\
 Herman Sætre\
-Mikkel Emil Lange Friis
+Mikkel Emil Lange Friis\
+Peter Olai Johnsen
