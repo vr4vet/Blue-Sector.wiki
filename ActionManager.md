@@ -8,7 +8,7 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
 
 * **Prefab:** `ActionManager`, located in `VR4VET/Components/ActionManager`
 * **Required Components on the GameObject:**
-  * `ActionManager.cs
+  * `ActionManager.cs`
   * `IdleTimer`
 * **Also requires to function properly:**
   * Optional `Grabber` instances (for grab/release events)
@@ -48,7 +48,6 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
   Task.Task
    └─ Task.Subtask
        └─ Task.Step
-  
 ```
 * **Initialize:**
   Call `ActionManager.Instance.LogTaskHierarchy(List<Task.Task> tasks)` once a task list is ready.
@@ -57,7 +56,6 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
   
 ```csharp
   ActionManager.Instance.LogStepCompletion(finishedStep);
-  
 ```
 * **Summary Generation:**
   * Call `ActionManager.Instance.TaskSummary()` (e.g. via in-VR Tablet UI button).
@@ -77,7 +75,6 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
     public string role;    // e.g. "user" or "assistant"
     public string content;
   }
-  
 ```
 * **AI Functionality Toggle:**
   * Controlled by `SetToggleBool(bool)` / `GetToggleBool()`
@@ -102,7 +99,6 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
                .Add("myCustomAction: details");
   // Optionally trim:
   // ActionManager.Instance.ShortenList(ActionManager.Instance.GetUploadData().user_actions, 20);
-  
 ```
 
 ### 🧪 Debugging & Troubleshooting
