@@ -55,4 +55,4 @@ This section is related to the improvements to the AI NPC functionality and the 
 
 * [NPC AI PREFAB](https://github.com/vr4vet/Blue-Sector/wiki/NPCAI)
 * [ActionManager](https://github.com/vr4vet/Blue-Sector/wiki/ActionManager)
-* [Chat-Service integration](https://github.com/vr4vet/Blue-Sector/wiki/Chat-Service)
+* [Chat-Service integration](https://github.com/vr4vet/Blue-Sector/wiki/Chat-Service-Integration)
