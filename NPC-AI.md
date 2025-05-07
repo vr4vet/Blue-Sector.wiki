@@ -55,7 +55,7 @@ _Assumes you are on a non-deprecated branch or in [the branch](https://github.co
 	![NpcScriptableObject](https://github.com/user-attachments/assets/0b48be8e-4913-4bb4-b240-071461b5fbed)
 	- Replace the `Npc Prefab` with the `NEW NPC AI` prefab.
 	- Choose if you want the chatlog with this NPC to be written into the global chat memory, making scripted and unscripted dialogue be a part of the "global memory" of NPC AIs
-	- Check `Is Ai Npc` to enable this NPC as a NPC AI, turning it into an NPC you can communicate with
+	- Check `Is NPC AI` to enable this NPC as a NPC AI, turning it into an NPC you can communicate with
 	- Add whatever Context Prompt this single NPC should have; In this example I gave the NPC its name and what the specific tasks it has in the Laboratory.
 	- Leave the Max Response Tokens be, as it is unused.
 4. The NPC AI will respond in the same Voice Preset Id you have set on the ScriptableObject

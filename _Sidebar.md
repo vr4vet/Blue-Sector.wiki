@@ -50,8 +50,8 @@ Fish feeding is a subsystem of blue-sector, which runs a simulation of feeding s
 * [Scoring](https://github.com/vr4vet/Blue-Sector/wiki/Scoring)
 * [Tutorial](https://github.com/vr4vet/Blue-Sector/wiki/Tutorial)
 
-## AI NPC
-This section is related to the improvements to the AI NPC functionality and the connecting system that it now works with.
+## NPC AI
+This section is related to the improvements to the NPC AI functionality and the connecting system that it now works with.
 
 * [NPC AI PREFAB](https://github.com/vr4vet/Blue-Sector/wiki/NPC-AI)
 * [ActionManager](https://github.com/vr4vet/Blue-Sector/wiki/ActionManager)

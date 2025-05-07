@@ -13,7 +13,7 @@ A singleton “logger” MonoBehaviour that tracks player interactions, task pro
 * **Also requires to function properly:**
   * Optional `Grabber` instances (for grab/release events)
   * A running Task system via `WatchManager` (defines `Task.Task`, `Task.Subtask`, `Task.Step`)
-  * A chat/AI NPC implementation (to consume global chat logs)
+  * A chat/NPC AI implementation (to consume global chat logs)
   * A way to send the global chat logs (Handled by `AIRequest.cs` through `AIConversationController.cs`
   * Ideally [Chat-Service](https://github.com/vr4vet/chat-service/wiki) running on a server somewhere
 
