@@ -10,4 +10,4 @@ Here is an overview of different links to get you to understand chat-service
 
 
 
-_MORE SPECIFIC UPDATES REGARDING CONNECTING TO BE ADDED_
+_MORE SPECIFIC UPDATES REGARDING CONNECTING TO CHAT-SERVICE TO BE ADDED_
