@@ -18,7 +18,7 @@ Upon pressing the 'B' button as instructed (or 'E' on the keyboard if running it
 
 ![NPC replying to the user](https://github.com/user-attachments/assets/f419dcc0-416f-441a-a58e-c707c2c5e5b2)
 
-After receiving a response from [Chat-Service](https://github.com/vr4vet/chat-service/wiki) based on what the user said, the response will be shown in the dialogue box and spoken via the [Text-To-Speech system](NPC.md#text-to-speech-system). Here the AI NPC has been given context about their specific role, in addition to the [Chat-Service](https://github.com/vr4vet/chat-service/wiki) Base-Prompt and other relevant information about their environment.
+After receiving a response from [Chat-Service](https://github.com/vr4vet/chat-service/wiki) based on what the user said, the response will be shown in the dialogue box and spoken via Wit, as the rest of the NPCs use. Here the AI NPC has been given context about their specific role, in addition to the [Chat-Service](https://github.com/vr4vet/chat-service/wiki) Base-Prompt and other relevant information about their environment.
 
 ![Transcript of user speech](https://github.com/user-attachments/assets/cd481628-fb0c-42f4-b78a-2e0371816268)
 
