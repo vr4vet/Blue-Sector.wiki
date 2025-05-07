@@ -1,10 +1,8 @@
-
+❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗
 ***
-
 **THIS SHOULD PROBABLY REPLACE THE AI NPC IN THE VR4VET WIKI WHEN APPROPRIATE** [VR4VET wiki](https://github.com/vr4vet/vr4vet/wiki/NPC-AI), however I will have it here as of now since I lack permission to post it there.
-
 ***
-
+❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗❗
 
 AI NPC is a prefab variant of the existing [NPC prefab](https://github.com/vr4vet/vr4vet/wiki/NPC) that adds the ability for a user to converse with set NPCs in the game world. It adheres to look and feel of the existing dialogue box, and since it is a prefab variant it will update along with new features. The prefab variant allows spoken conversations in-between scripted dialogue. Here the user can ask the AI NPC about various questions regarding the environment around them, the tasks at hand and whatever else is tracked by the [ActionManager](https://github.com/vr4vet/Blue-Sector/wiki/ActionManager), or other information in the [RAG](https://github.com/vr4vet/chat-service/wiki/RAG-Service).
 
