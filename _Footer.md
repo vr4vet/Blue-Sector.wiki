@@ -7,4 +7,4 @@ Markus Aleksander Råkil Johansen\
 Jon Pape Hallem\
 Herman Sætre\
 Mikkel Emil Lange Friis\
-Peter Olai Johnse
+Peter Olai Johnsen
