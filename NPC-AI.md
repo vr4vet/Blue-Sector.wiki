@@ -89,6 +89,7 @@ Currently when the user loses internet connection and attempts to converse with 
 * Whisper's "tiny" and "base" weights work well with English and German, but they are not great at interpreting Norwegian or Dutch. The accuracy can be improved by using larger weights, but this will come at the cost of processing time.
 - Some specialized scripts rely on the dialogue box and some strings, this might cause a problem if a string that is checked for is included in a LLM response.
 - The NPC AI can hallucinate and mistakenly refer to the player as the NPCs name. This can be fixed by having a more robust system in [**ActionManager**](ActionManager) to send context of the request given from that NPC, and to do some prompt engineering for the base-prompt in [Chat-Service](https://github.com/vr4vet/chat-service/wiki)
+- After interrupting the NPCs scripted dialogue the only option is to restart the whole dialogue tree, which can disrupt dialogue that depends on task progression and vice versa.
 
 # Coding conventions
 The [vr4vet coding conventions](https://github.com/vr4vet/vr4vet/wiki/Coding-Conventions) have mostly been followed~~, with the exception of variable names. Variable names in this package generally use camelCase, but references to the package's AI classes (i. e. AIConversationController.cs) are PascalCase and prepended with an underscore.~~ The names for variables which the old version used has mostly been refabricated to adhere to the coding conventions.
