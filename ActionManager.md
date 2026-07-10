@@ -89,7 +89,8 @@ _(this should be updated to Text Fields on gameObjects or the like... at least i
 * **AI Functionality Toggle:**
   * Controlled by `SetToggleBool(bool)` / `GetToggleBool()`
   * Used by AI NPCs (e.g. “AIna” in ReceptionOutdoor scene) to determine if AI features are enabled
-
+* **AI Function calling:**
+  * To allow the AI to call a function simply add the function to the CallableFunctions dictionary with the function name as the key.
 ---
 
 ### UploadData & Networking
