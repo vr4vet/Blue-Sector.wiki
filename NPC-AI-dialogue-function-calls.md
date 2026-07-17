@@ -13,7 +13,7 @@ Currently the agent and app handles a few function calls:
 # Function calls
 
 ### Teleport:
-name: teleport
+name: Teleport
 
 Fields: Coords (string)
 
