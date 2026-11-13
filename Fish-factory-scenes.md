@@ -42,5 +42,7 @@ It uses the _Obi Rope 7.2_ library, which is **not available** in the public rep
 A custom script has also been written to define the maximum distance the hose can stretch before it is released from the player's hands. To adjust this distance, locate the Hose Distance Release component on the HoseGrab GameObject.
 
 
+
+
 At the moment this scene is the ideal starting point for the simulation.
 
