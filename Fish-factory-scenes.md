@@ -34,5 +34,13 @@ The HSE station is transferred to this project from the previous iteration of th
 * Equipping a steel glove on the non-dominant hand and a silicone glove on the dominant hand.
 * Washing boots then equipping them.
 
+## Hose
+The hose has been added to this scene. It is located in Sink_Functions and is named Hose. Inside the empty Hose GameObject, you can find all the components required for it to function.
+
+It uses the _Obi Rope 7.2_ library, which is **not available** in the public repository.
+
+A custom script has also been written to define the maximum distance the hose can stretch before it is released from the player's hands. To adjust this distance, locate the Hose Distance Release component on the HoseGrab GameObject.
+
+
 At the moment this scene is the ideal starting point for the simulation.
 
